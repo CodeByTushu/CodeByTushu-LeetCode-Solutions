@@ -1,5 +1,54 @@
 [
   {
+    "id": "2076",
+    "title": "Process Restricted Friend Requests",
+    "slug": "process-restricted-friend-requests",
+    "date": "29 November 2026",
+    "dateIso": "2026-11-29",
+    "formattedDate": "29 Nov 2026",
+    "year": "2026",
+    "month": "November",
+    "dayFolder": "29-November",
+    "problemFolder": "2076-Process-Restricted-Friend-Requests",
+    "folderPath": "solutions/November/29-November/2076-Process-Restricted-Friend-Requests",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+    "leetcodeUrl": "https://leetcode.com/problems/process-restricted-friend-requests/",
+    "youtubeUrl": "https://youtu.be/ils25pvg_jE",
+    "tags": [
+      "Disjoint Set Union",
+      "Graph",
+      "Union Find"
+    ],
+    "summary": "Process dynamic friend requests sequentially using DSU, verifying that merging components does not violate any given direct or indirect friendship restriction.",
+    "approach": "Represent friend circles via Disjoint Set Union (DSU) with path compression. For each request (u, v), if u and v are already in the same component, accept it. Otherwise, verify against all restrictions that no forbidden pair (x, y) would end up in the same component. If valid, union the components.",
+    "timeComplexity": "O(M * R * α(N))",
+    "auxiliarySpaceComplexity": "O(N + M)",
+    "spaceComplexity": "O(N + M)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/November/29-November/2076-Process-Restricted-Friend-Requests/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/November/29-November/2076-Process-Restricted-Friend-Requests/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/November/29-November/2076-Process-Restricted-Friend-Requests/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/November/29-November/2076-Process-Restricted-Friend-Requests/solution.js"
+      }
+    }
+  },
+  {
     "id": "3947",
     "title": "Maximum Number of Items From Sale II",
     "slug": "maximum-number-of-items-from-sale-ii",

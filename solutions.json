@@ -1,5 +1,55 @@
 [
   {
+    "id": "1357",
+    "title": "Apply Discount Every n Orders",
+    "slug": "apply-discount-every-n-orders",
+    "date": "30 November 2026",
+    "dateIso": "2026-11-30",
+    "formattedDate": "30 Nov 2026",
+    "year": "2026",
+    "month": "November",
+    "dayFolder": "30-November",
+    "problemFolder": "1357-Apply-Discount-Every-n-Orders",
+    "folderPath": "solutions/November/30-November/1357-Apply-Discount-Every-n-Orders",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+    "leetcodeUrl": "https://leetcode.com/problems/apply-discount-every-n-orders/",
+    "youtubeUrl": "https://youtu.be/w3gtd0eG1rE",
+    "tags": [
+      "Array",
+      "Design",
+      "Hash Table",
+      "Simulation"
+    ],
+    "summary": "Simulate a supermarket cashier system applying a percentage discount to every n-th customer bill using a hash table for O(1) product price lookups.",
+    "approach": "Store product ID to unit price mappings in a hash map during initialization. For each transaction in getBill, increment the customer counter, calculate the total subtotal by looking up each item's price, and apply the percentage discount if count % n == 0.",
+    "timeComplexity": "O(P) init, O(K) getBill",
+    "auxiliarySpaceComplexity": "O(P)",
+    "spaceComplexity": "O(P)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/November/30-November/1357-Apply-Discount-Every-n-Orders/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/November/30-November/1357-Apply-Discount-Every-n-Orders/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/November/30-November/1357-Apply-Discount-Every-n-Orders/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/November/30-November/1357-Apply-Discount-Every-n-Orders/solution.js"
+      }
+    }
+  },
+  {
     "id": "2076",
     "title": "Process Restricted Friend Requests",
     "slug": "process-restricted-friend-requests",

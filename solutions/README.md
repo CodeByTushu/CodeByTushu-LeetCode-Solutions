@@ -10,7 +10,7 @@
 
 <p align="center">
   <a href="../README.md"><img src="https://img.shields.io/badge/⬅️_Back_to-Main_Repository-161b22?style=for-the-badge&logo=github&logoColor=white" alt="Main Repo"/></a>
-  <a href="./October/"><img src="https://img.shields.io/badge/🎃_Active_Month-October_2026-10b981?style=for-the-badge&logo=codeforces&logoColor=white" alt="Active October"/></a>
+  <a href="./December/"><img src="https://img.shields.io/badge/🎄_Active_Month-December_2026-10b981?style=for-the-badge&logo=codeforces&logoColor=white" alt="Active December"/></a>
   <a href="https://codebytushu.com/Leetcode/"><img src="https://img.shields.io/badge/Live_Platform-codebytushu.com%2FLeetcode-ffc400?style=for-the-badge&logo=google-chrome&logoColor=black" alt="Live Platform"/></a>
   <a href="https://www.youtube.com/@codebytushu"><img src="https://img.shields.io/badge/YouTube-@codebytushu-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel"/></a>
 </p>
@@ -34,22 +34,22 @@ Select any month below to jump straight to that month's folder and view its date
 | 🍂 **September** | Q3 (Autumn) | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse September Solutions (30 Days)**](./September/) |
 | 🎃 **October** | **Q4 (Autumn)** | **31 Solved** | 🟢 **Complete Series** | [👉 **Browse October Solutions (31 Days)**](./October/) |
 | 🍁 **November** | **Q4 (Late Autumn)** | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse November Solutions (30 Days)**](./November/) |
-| 🎄 **December** | Q4 (Winter Finale) | — | 📁 Upcoming Series | [📂 Browse December](./December/) |
+| 🎄 **December** | **Q4 (Winter Finale)** | **1 Solved** | 🟢 **Active Series** | [👉 **Browse December Solutions (1 Day)**](./December/) |
 
 ---
 
-## ⚡ Current Active Series: November 2026
+## ⚡ Current Active Series: December 2026
 
-The **November 2026 Daily Series** is actively running! Solutions are solved and verified across all four languages with dedicated video walkthroughs.
+The **December 2026 Daily Series** is actively running! Solutions are solved and verified across all four languages with dedicated video walkthroughs.
 
-👉 **[Click here to view the complete November 2026 Archive](./November/)**
+👉 **[Click here to view the complete December 2026 Archive](./December/)**
 
-### November Quick Highlights:
-- 🟢 **Easy Problems (8):** #1385, #3736, #3105, #3364, #2243, #2124, #3411, #3360
-- 🟡 **Medium Problems (15):** #453, #462, #2747, #1882, #1267, #3693, #3789, #1524, #2914, #2567, #3331, #1352, #3946, #3947, #1357
-- 🔴 **Hard Problems (7):** #3505, #1606, #3420, #2911, #3041, #3934, #2076
+### December Quick Highlights:
+- 🟢 **Easy Problems (0):** —
+- 🟡 **Medium Problems (1):** #1201
+- 🔴 **Hard Problems (0):** —
 - 💻 **Language Coverage:** Java, Python, C++, JavaScript (100%)
-- 🎥 **Video Solutions:** 30 / 30 YouTube walkthroughs attached
+- 🎥 **Video Solutions:** 1 / 1 YouTube walkthroughs attached
 
 ---
 
@@ -75,7 +75,7 @@ solutions/
 <p align="center">
   <a href="../README.md"><strong>⬅️ Return to Main Repository</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
-  <a href="./November/"><strong>🍁 Browse November Solutions (19 Solved)</strong></a>
+  <a href="./November/"><strong>🍁 Browse November Solutions (30 Solved)</strong></a>
   &nbsp;&nbsp;•&nbsp;&nbsp;
   <a href="https://codebytushu.com/Leetcode/"><strong>🌐 Official Live Platform</strong></a>
 </p>

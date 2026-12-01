@@ -1,5 +1,55 @@
 [
   {
+    "id": "1201",
+    "title": "Ugly Number III",
+    "slug": "ugly-number-iii",
+    "date": "01 December 2026",
+    "dateIso": "2026-12-01",
+    "formattedDate": "01 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "01-December",
+    "problemFolder": "1201-Ugly-Number-III",
+    "folderPath": "solutions/December/01-December/1201-Ugly-Number-III",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/ugly-number-iii/",
+    "leetcodeUrl": "https://leetcode.com/problems/ugly-number-iii/",
+    "youtubeUrl": "https://youtu.be/Uu2x7XmXQxQ",
+    "tags": [
+      "Binary Search",
+      "Combinatorics",
+      "Math",
+      "Number Theory"
+    ],
+    "summary": "Find the n-th positive integer divisible by a, b, or c using Binary Search on Answer combined with the 3-set Inclusion-Exclusion Principle and overflow-safe LCM.",
+    "approach": "Precompute pairwise and triple LCMs (ab, ac, bc, abc) via Euclidean GCD. Binary search the answer over [1, 2e9] by counting multiples <= mid with Inclusion-Exclusion until finding the smallest value with count >= n.",
+    "timeComplexity": "O(log(max(a, b, c)) + log(2 * 10^9))",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(log(min(a, b, c)))",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/01-December/1201-Ugly-Number-III/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/01-December/1201-Ugly-Number-III/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/01-December/1201-Ugly-Number-III/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/01-December/1201-Ugly-Number-III/solution.js"
+      }
+    }
+  },
+  {
     "id": "1357",
     "title": "Apply Discount Every n Orders",
     "slug": "apply-discount-every-n-orders",

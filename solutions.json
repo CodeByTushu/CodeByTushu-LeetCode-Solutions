@@ -1,5 +1,56 @@
 [
   {
+    "id": "1202",
+    "title": "Smallest String With Swaps",
+    "slug": "smallest-string-with-swaps",
+    "date": "02 December 2026",
+    "dateIso": "2026-12-02",
+    "formattedDate": "02 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "02-December",
+    "problemFolder": "1202-Smallest-String-With-Swaps",
+    "folderPath": "solutions/December/02-December/1202-Smallest-String-With-Swaps",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+    "leetcodeUrl": "https://leetcode.com/problems/smallest-string-with-swaps/",
+    "youtubeUrl": "https://youtu.be/_54dMztReH0",
+    "tags": [
+      "Array",
+      "Graph",
+      "Sorting",
+      "String",
+      "Union Find"
+    ],
+    "summary": "Construct the lexicographically smallest string achievable by swapping any connected index pairs arbitrarily many times using DSU and bucket counting sort.",
+    "approach": "Group swappable indices into connected components via Disjoint Set Union (DSU) with iterative path halving. Count lowercase letter frequencies in lazy 26-element buckets per component root, then reconstruct the output greedily using monotonic character pointers.",
+    "timeComplexity": "O((n + m) * α(n) + 26n)",
+    "auxiliarySpaceComplexity": "O(n + 26K)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/02-December/1202-Smallest-String-With-Swaps/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/02-December/1202-Smallest-String-With-Swaps/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/02-December/1202-Smallest-String-With-Swaps/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/02-December/1202-Smallest-String-With-Swaps/solution.js"
+      }
+    }
+  },
+  {
     "id": "1201",
     "title": "Ugly Number III",
     "slug": "ugly-number-iii",

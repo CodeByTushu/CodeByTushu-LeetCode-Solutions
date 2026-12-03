@@ -34,7 +34,7 @@ Select any month below to jump straight to that month's folder and view its date
 | 🍂 **September** | Q3 (Autumn) | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse September Solutions (30 Days)**](./September/) |
 | 🎃 **October** | **Q4 (Autumn)** | **31 Solved** | 🟢 **Complete Series** | [👉 **Browse October Solutions (31 Days)**](./October/) |
 | 🍁 **November** | **Q4 (Late Autumn)** | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse November Solutions (30 Days)**](./November/) |
-| 🎄 **December** | **Q4 (Winter Finale)** | **2 Solved** | 🟢 **Active Series** | [👉 **Browse December Solutions (2 Days)**](./December/) |
+| 🎄 **December** | **Q4 (Winter Finale)** | **3 Solved** | 🟢 **Active Series** | [👉 **Browse December Solutions (3 Days)**](./December/) |
 
 ---
 
@@ -47,9 +47,9 @@ The **December 2026 Daily Series** is actively running! Solutions are solved and
 ### December Quick Highlights:
 - 🟢 **Easy Problems (0):** —
 - 🟡 **Medium Problems (2):** #1201, #1202
-- 🔴 **Hard Problems (0):** —
+- 🔴 **Hard Problems (1):** #1203
 - 💻 **Language Coverage:** Java, Python, C++, JavaScript (100%)
-- 🎥 **Video Solutions:** 2 / 2 YouTube walkthroughs attached
+- 🎥 **Video Solutions:** 3 / 3 YouTube walkthroughs attached
 
 ---
 

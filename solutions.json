@@ -1,5 +1,54 @@
 [
   {
+    "id": "1203",
+    "title": "Sort Items by Groups Respecting Dependencies",
+    "slug": "sort-items-by-groups-respecting-dependencies",
+    "date": "03 December 2026",
+    "dateIso": "2026-12-03",
+    "formattedDate": "03 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "03-December",
+    "problemFolder": "1203-Sort-Items-by-Groups-Respecting-Dependencies",
+    "folderPath": "solutions/December/03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "leetcodeUrl": "https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/",
+    "youtubeUrl": "https://youtu.be/Exmnu1G0XcU",
+    "tags": [
+      "Breadth-First Search",
+      "Graph",
+      "Topological Sort"
+    ],
+    "summary": "Sort items while keeping group members contiguous and respecting directed dependencies using dual-level Kahn's BFS topological sort.",
+    "approach": "Assign unique singleton group IDs to ungrouped (-1) items. Build both an item-level dependency DAG and an inter-group dependency DAG. Run Kahn's BFS topological sort on both graphs; if either has a cycle, return empty. Otherwise bucket items by group preserving itemOrder and concatenate by groupOrder.",
+    "timeComplexity": "O(n + m + E)",
+    "auxiliarySpaceComplexity": "O(n + m + E)",
+    "spaceComplexity": "O(n + m + E)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.js"
+      }
+    }
+  },
+  {
     "id": "1202",
     "title": "Smallest String With Swaps",
     "slug": "smallest-string-with-swaps",

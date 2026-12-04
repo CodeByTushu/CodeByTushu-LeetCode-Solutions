@@ -1,5 +1,53 @@
 [
   {
+    "id": "3884",
+    "title": "First Matching Character From Both Ends",
+    "slug": "first-matching-character-from-both-ends",
+    "date": "04 December 2026",
+    "dateIso": "2026-12-04",
+    "formattedDate": "04 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "04-December",
+    "problemFolder": "3884-First-Matching-Character-From-Both-Ends",
+    "folderPath": "solutions/December/04-December/3884-First-Matching-Character-From-Both-Ends",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "leetcodeUrl": "https://leetcode.com/problems/first-matching-character-from-both-ends/",
+    "youtubeUrl": "https://youtu.be/vpf3qB1gjyY",
+    "tags": [
+      "String",
+      "Two Pointers"
+    ],
+    "summary": "Find the smallest index i in string s such that s[i] == s[n - i - 1] via symmetric mirror indexing.",
+    "approach": "Scan index i sequentially from 0 to n - 1, comparing s[i] directly against its symmetric counterpart s[n - i - 1] and returning i upon the first match, or -1 if none exists.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/04-December/3884-First-Matching-Character-From-Both-Ends/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/04-December/3884-First-Matching-Character-From-Both-Ends/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/04-December/3884-First-Matching-Character-From-Both-Ends/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/04-December/3884-First-Matching-Character-From-Both-Ends/solution.js"
+      }
+    }
+  },
+  {
     "id": "1203",
     "title": "Sort Items by Groups Respecting Dependencies",
     "slug": "sort-items-by-groups-respecting-dependencies",

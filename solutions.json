@@ -1,5 +1,54 @@
 [
   {
+    "id": "3561",
+    "title": "Resulting String After Adjacent Removals",
+    "slug": "resulting-string-after-adjacent-removals",
+    "date": "05 December 2026",
+    "dateIso": "2026-12-05",
+    "formattedDate": "05 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "05-December",
+    "problemFolder": "3561-Resulting-String-After-Adjacent-Removals",
+    "folderPath": "solutions/December/05-December/3561-Resulting-String-After-Adjacent-Removals",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+    "leetcodeUrl": "https://leetcode.com/problems/resulting-string-after-adjacent-removals/",
+    "youtubeUrl": "https://youtu.be/546nPgG1Jqg",
+    "tags": [
+      "Simulation",
+      "Stack",
+      "String"
+    ],
+    "summary": "Repeatedly remove leftmost adjacent circularly consecutive letter pairs from string s in O(n) time using a StringBuilder-backed stack.",
+    "approach": "Maintain surviving characters in a StringBuilder stack. For each incoming character, compare its absolute ASCII difference with the stack top; if diff == 1 or diff == 25 (circular 'a' and 'z'), pop the top character in O(1); otherwise push the new character.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/05-December/3561-Resulting-String-After-Adjacent-Removals/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/05-December/3561-Resulting-String-After-Adjacent-Removals/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/05-December/3561-Resulting-String-After-Adjacent-Removals/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/05-December/3561-Resulting-String-After-Adjacent-Removals/solution.js"
+      }
+    }
+  },
+  {
     "id": "3884",
     "title": "First Matching Character From Both Ends",
     "slug": "first-matching-character-from-both-ends",

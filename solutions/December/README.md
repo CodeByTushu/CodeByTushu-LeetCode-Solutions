@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **4** | Days 01 – 04 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **5** | Days 01 – 05 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **1** | Problems #3884 |
-| 🟡 **Medium Problems** | **2** | Problems #1201, #1202 |
+| 🟡 **Medium Problems** | **3** | Problems #1201, #1202, #3561 |
 | 🔴 **Hard Problems** | **1** | Problems #1203 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **4 / 4** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **5 / 5** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3561** | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | <span style="color:#ffc400">**Medium**</span> | 05 Dec 2026 | [Java](./05-December/3561-Resulting-String-After-Adjacent-Removals/Solution.java) | [Python](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.py) | [C++](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.cpp) | [JS](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.js) | [Watch Video](https://youtu.be/546nPgG1Jqg) | [📁 05-December](./05-December/3561-Resulting-String-After-Adjacent-Removals/) |
 | **3884** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | <span style="color:#00b8a3">**Easy**</span> | 04 Dec 2026 | [Java](./04-December/3884-First-Matching-Character-From-Both-Ends/Solution.java) | [Python](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.py) | [C++](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.cpp) | [JS](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.js) | [Watch Video](https://youtu.be/vpf3qB1gjyY) | [📁 04-December](./04-December/3884-First-Matching-Character-From-Both-Ends/) |
 | **1203** | [Sort Items by Groups Respecting Dependencies](https://leetcode.com/problems/sort-items-by-groups-respecting-dependencies/) | <span style="color:#ff375f">**Hard**</span> | 03 Dec 2026 | [Java](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/Solution.java) | [Python](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.py) | [C++](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.cpp) | [JS](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/solution.js) | [Watch Video](https://youtu.be/Exmnu1G0XcU) | [📁 03-December](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/) |
 | **1202** | [Smallest String With Swaps](https://leetcode.com/problems/smallest-string-with-swaps/) | <span style="color:#ffc400">**Medium**</span> | 02 Dec 2026 | [Java](./02-December/1202-Smallest-String-With-Swaps/Solution.java) | [Python](./02-December/1202-Smallest-String-With-Swaps/solution.py) | [C++](./02-December/1202-Smallest-String-With-Swaps/solution.cpp) | [JS](./02-December/1202-Smallest-String-With-Swaps/solution.js) | [Watch Video](https://youtu.be/_54dMztReH0) | [📁 02-December](./02-December/1202-Smallest-String-With-Swaps/) |
@@ -43,6 +44,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[05 December 2026](./05-December/)**: [#3561 Resulting String After Adjacent Removals](./05-December/3561-Resulting-String-After-Adjacent-Removals/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[04 December 2026](./04-December/)**: [#3884 First Matching Character From Both Ends](./04-December/3884-First-Matching-Character-From-Both-Ends/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[03 December 2026](./03-December/)**: [#1203 Sort Items by Groups Respecting Dependencies](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[02 December 2026](./02-December/)**: [#1202 Smallest String With Swaps](./02-December/1202-Smallest-String-With-Swaps/) — <span style="color:#ffc400">Medium</span>
@@ -59,8 +61,10 @@
 - **Graph**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Math**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
+- **Simulation**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)
-- **String**: [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Stack**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
+- **String**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Topological Sort**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Two Pointers**: [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/)
 - **Union Find**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)

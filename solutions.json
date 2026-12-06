@@ -1,5 +1,54 @@
 [
   {
+    "id": "2097",
+    "title": "Valid Arrangement of Pairs",
+    "slug": "valid-arrangement-of-pairs",
+    "date": "06 December 2026",
+    "dateIso": "2026-12-06",
+    "formattedDate": "06 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "06-December",
+    "problemFolder": "2097-Valid-Arrangement-of-Pairs",
+    "folderPath": "solutions/December/06-December/2097-Valid-Arrangement-of-Pairs",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "leetcodeUrl": "https://leetcode.com/problems/valid-arrangement-of-pairs/",
+    "youtubeUrl": "https://youtu.be/xNI6WsUjA2k",
+    "tags": [
+      "Depth-First Search",
+      "Eulerian Circuit",
+      "Graph"
+    ],
+    "summary": "Find a valid Eulerian chain of directed integer pairs using sparse HashMap graphs and iterative Hierholzer's algorithm.",
+    "approach": "Model pairs as directed edges in a sparse HashMap adjacency list while tracking out-degree and in-degree. Start at the vertex with outDeg - inDeg == 1 (or any vertex if an Eulerian circuit), run iterative Hierholzer's algorithm with an explicit stack, reverse the collected post-order path, and emit consecutive edge pairs.",
+    "timeComplexity": "O(V + E)",
+    "auxiliarySpaceComplexity": "O(V + E)",
+    "spaceComplexity": "O(V + E)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/06-December/2097-Valid-Arrangement-of-Pairs/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/06-December/2097-Valid-Arrangement-of-Pairs/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/06-December/2097-Valid-Arrangement-of-Pairs/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/06-December/2097-Valid-Arrangement-of-Pairs/solution.js"
+      }
+    }
+  },
+  {
     "id": "3561",
     "title": "Resulting String After Adjacent Removals",
     "slug": "resulting-string-after-adjacent-removals",

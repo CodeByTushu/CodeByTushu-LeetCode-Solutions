@@ -1,5 +1,53 @@
 [
   {
+    "id": "2086",
+    "title": "Minimum Number of Food Buckets to Feed the Hamsters",
+    "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",
+    "date": "07 December 2026",
+    "dateIso": "2026-12-07",
+    "formattedDate": "07 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "07-December",
+    "problemFolder": "2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters",
+    "folderPath": "solutions/December/07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/",
+    "youtubeUrl": "https://youtu.be/HjFwuXWTUio",
+    "tags": [
+      "Greedy",
+      "String"
+    ],
+    "summary": "Compute the minimum food buckets needed to feed every hamster in O(n) time by greedily placing buckets to the right of unfed hamsters whenever possible.",
+    "approach": "Scan left to right over a mutable character array. Skip non-hamsters and hamsters already fed by a bucket at i - 1. Otherwise, greedily place a bucket at i + 1 if empty (so it can also feed i + 2), fall back to i - 1 if empty, or return -1 if neither spot is available.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.js"
+      }
+    }
+  },
+  {
     "id": "2097",
     "title": "Valid Arrangement of Pairs",
     "slug": "valid-arrangement-of-pairs",

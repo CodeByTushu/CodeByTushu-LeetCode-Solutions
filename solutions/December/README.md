@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **6** | Days 01 – 06 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **7** | Days 01 – 07 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **1** | Problems #3884 |
-| 🟡 **Medium Problems** | **3** | Problems #1201, #1202, #3561 |
+| 🟡 **Medium Problems** | **4** | Problems #1201, #1202, #3561, #2086 |
 | 🔴 **Hard Problems** | **2** | Problems #1203, #2097 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **6 / 6** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **7 / 7** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2086** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | <span style="color:#ffc400">**Medium**</span> | 07 Dec 2026 | [Java](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/Solution.java) | [Python](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.py) | [C++](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.cpp) | [JS](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.js) | [Watch Video](https://youtu.be/HjFwuXWTUio) | [📁 07-December](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) |
 | **2097** | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | <span style="color:#ff375f">**Hard**</span> | 06 Dec 2026 | [Java](./06-December/2097-Valid-Arrangement-of-Pairs/Solution.java) | [Python](./06-December/2097-Valid-Arrangement-of-Pairs/solution.py) | [C++](./06-December/2097-Valid-Arrangement-of-Pairs/solution.cpp) | [JS](./06-December/2097-Valid-Arrangement-of-Pairs/solution.js) | [Watch Video](https://youtu.be/xNI6WsUjA2k) | [📁 06-December](./06-December/2097-Valid-Arrangement-of-Pairs/) |
 | **3561** | [Resulting String After Adjacent Removals](https://leetcode.com/problems/resulting-string-after-adjacent-removals/) | <span style="color:#ffc400">**Medium**</span> | 05 Dec 2026 | [Java](./05-December/3561-Resulting-String-After-Adjacent-Removals/Solution.java) | [Python](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.py) | [C++](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.cpp) | [JS](./05-December/3561-Resulting-String-After-Adjacent-Removals/solution.js) | [Watch Video](https://youtu.be/546nPgG1Jqg) | [📁 05-December](./05-December/3561-Resulting-String-After-Adjacent-Removals/) |
 | **3884** | [First Matching Character From Both Ends](https://leetcode.com/problems/first-matching-character-from-both-ends/) | <span style="color:#00b8a3">**Easy**</span> | 04 Dec 2026 | [Java](./04-December/3884-First-Matching-Character-From-Both-Ends/Solution.java) | [Python](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.py) | [C++](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.cpp) | [JS](./04-December/3884-First-Matching-Character-From-Both-Ends/solution.js) | [Watch Video](https://youtu.be/vpf3qB1gjyY) | [📁 04-December](./04-December/3884-First-Matching-Character-From-Both-Ends/) |
@@ -45,6 +46,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[07 December 2026](./07-December/)**: [#2086 Minimum Number of Food Buckets to Feed the Hamsters](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[06 December 2026](./06-December/)**: [#2097 Valid Arrangement of Pairs](./06-December/2097-Valid-Arrangement-of-Pairs/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[05 December 2026](./05-December/)**: [#3561 Resulting String After Adjacent Removals](./05-December/3561-Resulting-String-After-Adjacent-Removals/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[04 December 2026](./04-December/)**: [#3884 First Matching Character From Both Ends](./04-December/3884-First-Matching-Character-From-Both-Ends/) — <span style="color:#00b8a3">Easy</span>
@@ -63,12 +65,13 @@
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Greedy**: [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
 - **Math**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Simulation**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
-- **String**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **String**: [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Topological Sort**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Two Pointers**: [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/)
 - **Union Find**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)

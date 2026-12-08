@@ -1,5 +1,53 @@
 [
   {
+    "id": "2256",
+    "title": "Minimum Average Difference",
+    "slug": "minimum-average-difference",
+    "date": "08 December 2026",
+    "dateIso": "2026-12-08",
+    "formattedDate": "08 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "08-December",
+    "problemFolder": "2256-Minimum-Average-Difference",
+    "folderPath": "solutions/December/08-December/2256-Minimum-Average-Difference",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/minimum-average-difference/",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-average-difference/",
+    "youtubeUrl": "https://youtu.be/Pjl6QCQn9_Y",
+    "tags": [
+      "Array",
+      "Prefix Sum"
+    ],
+    "summary": "Find the smallest index minimizing the absolute difference between integer-floored prefix and suffix averages using O(1) space scalar prefix sums.",
+    "approach": "Compute the 64-bit total array sum in Pass 1. In Pass 2, maintain a running leftSum and derive rightSum = total - leftSum in O(1), handling the rightAvg = 0 edge case at i == n - 1 and updating ans only on strictly smaller differences.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/08-December/2256-Minimum-Average-Difference/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/08-December/2256-Minimum-Average-Difference/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/08-December/2256-Minimum-Average-Difference/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/08-December/2256-Minimum-Average-Difference/solution.js"
+      }
+    }
+  },
+  {
     "id": "2086",
     "title": "Minimum Number of Food Buckets to Feed the Hamsters",
     "slug": "minimum-number-of-food-buckets-to-feed-the-hamsters",

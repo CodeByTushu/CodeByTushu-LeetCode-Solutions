@@ -1,5 +1,55 @@
 [
   {
+    "id": "2301",
+    "title": "Match Substring After Replacement",
+    "slug": "match-substring-after-replacement",
+    "date": "09 December 2026",
+    "dateIso": "2026-12-09",
+    "formattedDate": "09 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "09-December",
+    "problemFolder": "2301-Match-Substring-After-Replacement",
+    "folderPath": "solutions/December/09-December/2301-Match-Substring-After-Replacement",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "leetcodeUrl": "https://leetcode.com/problems/match-substring-after-replacement/",
+    "youtubeUrl": "https://youtu.be/rIac8eUck6c",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Sliding Window",
+      "String Matching"
+    ],
+    "summary": "Determine if sub can become a contiguous substring of s after at most one character replacement per position using a 128x128 ASCII lookup matrix and sliding window.",
+    "approach": "Precompute a 128x128 boolean lookup table can[old][new] from mappings since characters in sub can be replaced at most once. Slide a window of length k = sub.length across s and check each offset with early break on mismatch.",
+    "timeComplexity": "O(M + (N - K + 1) * K)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/09-December/2301-Match-Substring-After-Replacement/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.js"
+      }
+    }
+  },
+  {
     "id": "2256",
     "title": "Minimum Average Difference",
     "slug": "minimum-average-difference",

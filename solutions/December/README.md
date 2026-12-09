@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **8** | Days 01 – 08 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **9** | Days 01 – 09 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **1** | Problems #3884 |
 | 🟡 **Medium Problems** | **5** | Problems #1201, #1202, #3561, #2086, #2256 |
-| 🔴 **Hard Problems** | **2** | Problems #1203, #2097 |
+| 🔴 **Hard Problems** | **3** | Problems #1203, #2097, #2301 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **8 / 8** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **9 / 9** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2301** | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | <span style="color:#ff375f">**Hard**</span> | 09 Dec 2026 | [Java](./09-December/2301-Match-Substring-After-Replacement/Solution.java) | [Python](./09-December/2301-Match-Substring-After-Replacement/solution.py) | [C++](./09-December/2301-Match-Substring-After-Replacement/solution.cpp) | [JS](./09-December/2301-Match-Substring-After-Replacement/solution.js) | [Watch Video](https://youtu.be/rIac8eUck6c) | [📁 09-December](./09-December/2301-Match-Substring-After-Replacement/) |
 | **2256** | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | <span style="color:#ffc400">**Medium**</span> | 08 Dec 2026 | [Java](./08-December/2256-Minimum-Average-Difference/Solution.java) | [Python](./08-December/2256-Minimum-Average-Difference/solution.py) | [C++](./08-December/2256-Minimum-Average-Difference/solution.cpp) | [JS](./08-December/2256-Minimum-Average-Difference/solution.js) | [Watch Video](https://youtu.be/Pjl6QCQn9_Y) | [📁 08-December](./08-December/2256-Minimum-Average-Difference/) |
 | **2086** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | <span style="color:#ffc400">**Medium**</span> | 07 Dec 2026 | [Java](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/Solution.java) | [Python](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.py) | [C++](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.cpp) | [JS](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.js) | [Watch Video](https://youtu.be/HjFwuXWTUio) | [📁 07-December](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) |
 | **2097** | [Valid Arrangement of Pairs](https://leetcode.com/problems/valid-arrangement-of-pairs/) | <span style="color:#ff375f">**Hard**</span> | 06 Dec 2026 | [Java](./06-December/2097-Valid-Arrangement-of-Pairs/Solution.java) | [Python](./06-December/2097-Valid-Arrangement-of-Pairs/solution.py) | [C++](./06-December/2097-Valid-Arrangement-of-Pairs/solution.cpp) | [JS](./06-December/2097-Valid-Arrangement-of-Pairs/solution.js) | [Watch Video](https://youtu.be/xNI6WsUjA2k) | [📁 06-December](./06-December/2097-Valid-Arrangement-of-Pairs/) |
@@ -47,6 +48,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[09 December 2026](./09-December/)**: [#2301 Match Substring After Replacement](./09-December/2301-Match-Substring-After-Replacement/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[08 December 2026](./08-December/)**: [#2256 Minimum Average Difference](./08-December/2256-Minimum-Average-Difference/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[07 December 2026](./07-December/)**: [#2086 Minimum Number of Food Buckets to Feed the Hamsters](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[06 December 2026](./06-December/)**: [#2097 Valid Arrangement of Pairs](./06-December/2097-Valid-Arrangement-of-Pairs/) — <span style="color:#ff375f">Hard</span>
@@ -68,13 +70,16 @@
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
+- **Hash Table**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Math**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Prefix Sum**: [#2256](./08-December/2256-Minimum-Average-Difference/)
 - **Simulation**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
+- **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
-- **String**: [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **String**: [#2301](./09-December/2301-Match-Substring-After-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **String Matching**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Topological Sort**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Two Pointers**: [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/)
 - **Union Find**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)

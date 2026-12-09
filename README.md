@@ -22,7 +22,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Notes |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **2301** | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | <span style="color:#ff375f">**Hard**</span> | 09 Dec 2026 | [Java](./solutions/December/09-December/2301-Match-Substring-After-Replacement/Solution.java) | [Python](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.py) | [C++](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.cpp) | [JS](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.js) | [Watch Video](https://youtu.be/rIac8eUck6c) | [README](./solutions/December/09-December/2301-Match-Substring-After-Replacement/README.md) |
+| **2301** | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | <span style="color:#ff375f">**Hard**</span> | 09 Dec 2026 | [Java](./solutions/December/09-December/2301-Match-Substring-After-Replacement/Solution.java) | [Python](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.py) | [C++](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.cpp) | [JS](./solutions/December/09-December/2301-Match-Substring-After-Replacement/solution.js) | [Watch Video](https://youtu.be/5XUm2p97rT8) | [README](./solutions/December/09-December/2301-Match-Substring-After-Replacement/README.md) |
 
 <p align="center">
   <a href="./solutions/December/">

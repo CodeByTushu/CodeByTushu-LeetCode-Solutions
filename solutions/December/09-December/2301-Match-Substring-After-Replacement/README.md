@@ -2,7 +2,7 @@
 
 **Difficulty:** 🔴 Hard  
 **LeetCode Link:** [https://leetcode.com/problems/match-substring-after-replacement/](https://leetcode.com/problems/match-substring-after-replacement/)  
-**Video Walkthrough:** [Watch on YouTube](https://youtu.be/rIac8eUck6c)  
+**Video Walkthrough:** [Watch on YouTube](https://youtu.be/5XUm2p97rT8)  
 **Author:** CodeByTushu  
 
 ---

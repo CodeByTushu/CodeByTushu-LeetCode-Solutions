@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **9** | Days 01 – 09 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **10** | Days 01 – 10 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **1** | Problems #3884 |
-| 🟡 **Medium Problems** | **5** | Problems #1201, #1202, #3561, #2086, #2256 |
+| 🟡 **Medium Problems** | **6** | Problems #1201, #1202, #3561, #2086, #2256, #2295 |
 | 🔴 **Hard Problems** | **3** | Problems #1203, #2097, #2301 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **9 / 9** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **10 / 10** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2295** | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | <span style="color:#ffc400">**Medium**</span> | 10 Dec 2026 | [Java](./10-December/2295-Replace-Elements-in-an-Array/Solution.java) | [Python](./10-December/2295-Replace-Elements-in-an-Array/solution.py) | [C++](./10-December/2295-Replace-Elements-in-an-Array/solution.cpp) | [JS](./10-December/2295-Replace-Elements-in-an-Array/solution.js) | [Watch Video](https://youtu.be/O5DU4hBl9DA) | [📁 10-December](./10-December/2295-Replace-Elements-in-an-Array/) |
 | **2301** | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | <span style="color:#ff375f">**Hard**</span> | 09 Dec 2026 | [Java](./09-December/2301-Match-Substring-After-Replacement/Solution.java) | [Python](./09-December/2301-Match-Substring-After-Replacement/solution.py) | [C++](./09-December/2301-Match-Substring-After-Replacement/solution.cpp) | [JS](./09-December/2301-Match-Substring-After-Replacement/solution.js) | [Watch Video](https://youtu.be/5XUm2p97rT8) | [📁 09-December](./09-December/2301-Match-Substring-After-Replacement/) |
 | **2256** | [Minimum Average Difference](https://leetcode.com/problems/minimum-average-difference/) | <span style="color:#ffc400">**Medium**</span> | 08 Dec 2026 | [Java](./08-December/2256-Minimum-Average-Difference/Solution.java) | [Python](./08-December/2256-Minimum-Average-Difference/solution.py) | [C++](./08-December/2256-Minimum-Average-Difference/solution.cpp) | [JS](./08-December/2256-Minimum-Average-Difference/solution.js) | [Watch Video](https://youtu.be/Pjl6QCQn9_Y) | [📁 08-December](./08-December/2256-Minimum-Average-Difference/) |
 | **2086** | [Minimum Number of Food Buckets to Feed the Hamsters](https://leetcode.com/problems/minimum-number-of-food-buckets-to-feed-the-hamsters/) | <span style="color:#ffc400">**Medium**</span> | 07 Dec 2026 | [Java](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/Solution.java) | [Python](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.py) | [C++](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.cpp) | [JS](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/solution.js) | [Watch Video](https://youtu.be/HjFwuXWTUio) | [📁 07-December](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) |
@@ -48,6 +49,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[10 December 2026](./10-December/)**: [#2295 Replace Elements in an Array](./10-December/2295-Replace-Elements-in-an-Array/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[09 December 2026](./09-December/)**: [#2301 Match Substring After Replacement](./09-December/2301-Match-Substring-After-Replacement/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[08 December 2026](./08-December/)**: [#2256 Minimum Average Difference](./08-December/2256-Minimum-Average-Difference/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[07 December 2026](./07-December/)**: [#2086 Minimum Number of Food Buckets to Feed the Hamsters](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/) — <span style="color:#ffc400">Medium</span>
@@ -62,7 +64,7 @@
 
 ## 🏷️ Problem Categories & Tags in December
 
-- **Array**: [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Array**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Binary Search**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
@@ -70,11 +72,11 @@
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
-- **Hash Table**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
+- **Hash Table**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Math**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Prefix Sum**: [#2256](./08-December/2256-Minimum-Average-Difference/)
-- **Simulation**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
+- **Simulation**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
 - **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)

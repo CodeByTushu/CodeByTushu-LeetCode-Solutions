@@ -1,5 +1,54 @@
 [
   {
+    "id": "3983",
+    "title": "Subsequence After One Replacement",
+    "slug": "subsequence-after-one-replacement",
+    "date": "11 December 2026",
+    "dateIso": "2026-12-11",
+    "formattedDate": "11 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "11-December",
+    "problemFolder": "3983-Subsequence-After-One-Replacement",
+    "folderPath": "solutions/December/11-December/3983-Subsequence-After-One-Replacement",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "leetcodeUrl": "https://leetcode.com/problems/subsequence-after-one-replacement/",
+    "youtubeUrl": "https://youtu.be/WJywhvLtyUg",
+    "tags": [
+      "Two Pointers",
+      "String",
+      "Greedy"
+    ],
+    "summary": "Determine if string s can become a subsequence of t after at most one character replacement using greedy prefix and suffix subsequence matching.",
+    "approach": "Precompute pre[i] (next free index in t after matching s[0..i-1] from left) and suf[i] (smallest start index in t for matching s[i..n-1] from right). Return true if pre[n] <= m or any split i satisfies pre[i] < suf[i + 1].",
+    "timeComplexity": "O(n + m)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/11-December/3983-Subsequence-After-One-Replacement/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/11-December/3983-Subsequence-After-One-Replacement/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/11-December/3983-Subsequence-After-One-Replacement/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/11-December/3983-Subsequence-After-One-Replacement/solution.js"
+      }
+    }
+  },
+  {
     "id": "2295",
     "title": "Replace Elements in an Array",
     "slug": "replace-elements-in-an-array",

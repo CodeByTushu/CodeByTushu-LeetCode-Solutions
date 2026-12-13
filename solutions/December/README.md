@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **12** | Days 01 – 12 December completed (Active Series 🚀) |
-| 🟢 **Easy Problems** | **1** | Problems #3884 |
+| **Total Solved Problems** | **13** | Days 01 – 13 December completed (Active Series 🚀) |
+| 🟢 **Easy Problems** | **2** | Problems #3884, #1844 |
 | 🟡 **Medium Problems** | **8** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732 |
 | 🔴 **Hard Problems** | **3** | Problems #1203, #2097, #2301 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **12 / 12** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **13 / 13** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **1844** | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | <span style="color:#00b8a3">**Easy**</span> | 13 Dec 2026 | [Java](./13-December/1844-Replace-All-Digits-with-Characters/Solution.java) | [Python](./13-December/1844-Replace-All-Digits-with-Characters/solution.py) | [C++](./13-December/1844-Replace-All-Digits-with-Characters/solution.cpp) | [JS](./13-December/1844-Replace-All-Digits-with-Characters/solution.js) | [Watch Video](https://youtu.be/S-3RGeNhOWU) | [📁 13-December](./13-December/1844-Replace-All-Digits-with-Characters/) |
 | **3732** | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | <span style="color:#ffc400">**Medium**</span> | 12 Dec 2026 | [Java](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/Solution.java) | [Python](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.py) | [C++](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.cpp) | [JS](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.js) | [Watch Video](https://youtu.be/RhsFTfayhJI) | [📁 12-December](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/) |
 | **3983** | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | <span style="color:#ffc400">**Medium**</span> | 11 Dec 2026 | [Java](./11-December/3983-Subsequence-After-One-Replacement/Solution.java) | [Python](./11-December/3983-Subsequence-After-One-Replacement/solution.py) | [C++](./11-December/3983-Subsequence-After-One-Replacement/solution.cpp) | [JS](./11-December/3983-Subsequence-After-One-Replacement/solution.js) | [Watch Video](https://youtu.be/WJywhvLtyUg) | [📁 11-December](./11-December/3983-Subsequence-After-One-Replacement/) |
 | **2295** | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | <span style="color:#ffc400">**Medium**</span> | 10 Dec 2026 | [Java](./10-December/2295-Replace-Elements-in-an-Array/Solution.java) | [Python](./10-December/2295-Replace-Elements-in-an-Array/solution.py) | [C++](./10-December/2295-Replace-Elements-in-an-Array/solution.cpp) | [JS](./10-December/2295-Replace-Elements-in-an-Array/solution.js) | [Watch Video](https://youtu.be/O5DU4hBl9DA) | [📁 10-December](./10-December/2295-Replace-Elements-in-an-Array/) |
@@ -51,6 +52,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[13 December 2026](./13-December/)**: [#1844 Replace All Digits with Characters](./13-December/1844-Replace-All-Digits-with-Characters/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[12 December 2026](./12-December/)**: [#3732 Maximum Product of Three Elements After One Replacement](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[11 December 2026](./11-December/)**: [#3983 Subsequence After One Replacement](./11-December/3983-Subsequence-After-One-Replacement/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[10 December 2026](./10-December/)**: [#2295 Replace Elements in an Array](./10-December/2295-Replace-Elements-in-an-Array/) — <span style="color:#ffc400">Medium</span>
@@ -84,7 +86,7 @@
 - **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
-- **String**: [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2301](./09-December/2301-Match-Substring-After-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **String**: [#1844](./13-December/1844-Replace-All-Digits-with-Characters/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2301](./09-December/2301-Match-Substring-After-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **String Matching**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Topological Sort**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Two Pointers**: [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/)

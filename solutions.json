@@ -1,5 +1,54 @@
 [
   {
+    "id": "3732",
+    "title": "Maximum Product of Three Elements After One Replacement",
+    "slug": "maximum-product-of-three-elements-after-one-replacement",
+    "date": "12 December 2026",
+    "dateIso": "2026-12-12",
+    "formattedDate": "12 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "12-December",
+    "problemFolder": "3732-Maximum-Product-of-Three-Elements-After-One-Replacement",
+    "folderPath": "solutions/December/12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/",
+    "youtubeUrl": "https://youtu.be/RhsFTfayhJI",
+    "tags": [
+      "Array",
+      "Math",
+      "Greedy"
+    ],
+    "summary": "Find the maximum product of three elements after at most one replacement in [-10^5, 10^5] by tracking the top two absolute values in O(n) time and O(1) space.",
+    "approach": "Track the two largest absolute values first and second in a single linear pass. Replace a third element with +100000 or -100000 to match their product sign, returning first * second * 100000L.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.js"
+      }
+    }
+  },
+  {
     "id": "3983",
     "title": "Subsequence After One Replacement",
     "slug": "subsequence-after-one-replacement",

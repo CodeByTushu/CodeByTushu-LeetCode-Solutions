@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **11** | Days 01 – 11 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **12** | Days 01 – 12 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **1** | Problems #3884 |
-| 🟡 **Medium Problems** | **7** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983 |
+| 🟡 **Medium Problems** | **8** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732 |
 | 🔴 **Hard Problems** | **3** | Problems #1203, #2097, #2301 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **11 / 11** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **12 / 12** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3732** | [Maximum Product of Three Elements After One Replacement](https://leetcode.com/problems/maximum-product-of-three-elements-after-one-replacement/) | <span style="color:#ffc400">**Medium**</span> | 12 Dec 2026 | [Java](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/Solution.java) | [Python](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.py) | [C++](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.cpp) | [JS](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/solution.js) | [Watch Video](https://youtu.be/RhsFTfayhJI) | [📁 12-December](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/) |
 | **3983** | [Subsequence After One Replacement](https://leetcode.com/problems/subsequence-after-one-replacement/) | <span style="color:#ffc400">**Medium**</span> | 11 Dec 2026 | [Java](./11-December/3983-Subsequence-After-One-Replacement/Solution.java) | [Python](./11-December/3983-Subsequence-After-One-Replacement/solution.py) | [C++](./11-December/3983-Subsequence-After-One-Replacement/solution.cpp) | [JS](./11-December/3983-Subsequence-After-One-Replacement/solution.js) | [Watch Video](https://youtu.be/WJywhvLtyUg) | [📁 11-December](./11-December/3983-Subsequence-After-One-Replacement/) |
 | **2295** | [Replace Elements in an Array](https://leetcode.com/problems/replace-elements-in-an-array/) | <span style="color:#ffc400">**Medium**</span> | 10 Dec 2026 | [Java](./10-December/2295-Replace-Elements-in-an-Array/Solution.java) | [Python](./10-December/2295-Replace-Elements-in-an-Array/solution.py) | [C++](./10-December/2295-Replace-Elements-in-an-Array/solution.cpp) | [JS](./10-December/2295-Replace-Elements-in-an-Array/solution.js) | [Watch Video](https://youtu.be/O5DU4hBl9DA) | [📁 10-December](./10-December/2295-Replace-Elements-in-an-Array/) |
 | **2301** | [Match Substring After Replacement](https://leetcode.com/problems/match-substring-after-replacement/) | <span style="color:#ff375f">**Hard**</span> | 09 Dec 2026 | [Java](./09-December/2301-Match-Substring-After-Replacement/Solution.java) | [Python](./09-December/2301-Match-Substring-After-Replacement/solution.py) | [C++](./09-December/2301-Match-Substring-After-Replacement/solution.cpp) | [JS](./09-December/2301-Match-Substring-After-Replacement/solution.js) | [Watch Video](https://youtu.be/5XUm2p97rT8) | [📁 09-December](./09-December/2301-Match-Substring-After-Replacement/) |
@@ -50,6 +51,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[12 December 2026](./12-December/)**: [#3732 Maximum Product of Three Elements After One Replacement](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[11 December 2026](./11-December/)**: [#3983 Subsequence After One Replacement](./11-December/3983-Subsequence-After-One-Replacement/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[10 December 2026](./10-December/)**: [#2295 Replace Elements in an Array](./10-December/2295-Replace-Elements-in-an-Array/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[09 December 2026](./09-December/)**: [#2301 Match Substring After Replacement](./09-December/2301-Match-Substring-After-Replacement/) — <span style="color:#ff375f">Hard</span>
@@ -66,16 +68,16 @@
 
 ## 🏷️ Problem Categories & Tags in December
 
-- **Array**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Array**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Binary Search**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
-- **Greedy**: [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
+- **Greedy**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
 - **Hash Table**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
-- **Math**: [#1201](./01-December/1201-Ugly-Number-III/)
+- **Math**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Prefix Sum**: [#2256](./08-December/2256-Minimum-Average-Difference/)
 - **Simulation**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)

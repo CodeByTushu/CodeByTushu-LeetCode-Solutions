@@ -1,5 +1,54 @@
 [
   {
+    "id": "2088",
+    "title": "Count Fertile Pyramids in a Land",
+    "slug": "count-fertile-pyramids-in-a-land",
+    "date": "14 December 2026",
+    "dateIso": "2026-12-14",
+    "formattedDate": "14 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "14-December",
+    "problemFolder": "2088-Count-Fertile-Pyramids-in-a-Land",
+    "folderPath": "solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "leetcodeUrl": "https://leetcode.com/problems/count-fertile-pyramids-in-a-land/",
+    "youtubeUrl": "",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Matrix"
+    ],
+    "summary": "Count all pyramidal and inverse pyramidal plots in an m x n binary grid using rolling 1D Dynamic Programming in O(m * n) time and O(n) space.",
+    "approach": "Run two symmetric rolling 1D DP passes (top-to-bottom for inverse pyramids, bottom-to-top for upright pyramids) with 0-padded rows of length n + 2, accumulating curr[j + 1] - 1 for each fertile cell.",
+    "timeComplexity": "O(m * n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.js"
+      }
+    }
+  },
+  {
     "id": "1844",
     "title": "Replace All Digits with Characters",
     "slug": "replace-all-digits-with-characters",

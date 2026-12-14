@@ -49,7 +49,7 @@ The **December 2026 Daily Series** is actively running! Solutions are solved and
 - 🟡 **Medium Problems (8):** #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732
 - 🔴 **Hard Problems (4):** #1203, #2097, #2301, #2088
 - 💻 **Language Coverage:** Java, Python, C++, JavaScript (100%)
-- 🎥 **Video Solutions:** 13 / 14 YouTube walkthroughs attached
+- 🎥 **Video Solutions:** 14 / 14 YouTube walkthroughs attached
 
 ---
 

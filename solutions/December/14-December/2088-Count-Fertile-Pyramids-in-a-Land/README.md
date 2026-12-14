@@ -2,7 +2,7 @@
 
 **Difficulty:** 🔴 Hard  
 **LeetCode Link:** [https://leetcode.com/problems/count-fertile-pyramids-in-a-land/](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/)  
-**Video Walkthrough:** Coming Soon  
+**Video Walkthrough:** [Watch on YouTube](https://youtu.be/DdbJKYknvHg)  
 **Author:** CodeByTushu  
 
 ---

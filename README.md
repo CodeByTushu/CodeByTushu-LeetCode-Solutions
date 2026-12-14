@@ -22,7 +22,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Notes |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **2088** | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | <span style="color:#ff375f">**Hard**</span> | 14 Dec 2026 | [Java](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/Solution.java) | [Python](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.py) | [C++](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.cpp) | [JS](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.js) | Coming Soon | [README](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/README.md) |
+| **2088** | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | <span style="color:#ff375f">**Hard**</span> | 14 Dec 2026 | [Java](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/Solution.java) | [Python](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.py) | [C++](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.cpp) | [JS](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.js) | [Watch Video](https://youtu.be/DdbJKYknvHg) | [README](./solutions/December/14-December/2088-Count-Fertile-Pyramids-in-a-Land/README.md) |
 
 <p align="center">
   <a href="./solutions/December/">

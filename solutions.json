@@ -1,5 +1,53 @@
 [
   {
+    "id": "1992",
+    "title": "Find All Groups of Farmland",
+    "slug": "find-all-groups-of-farmland",
+    "date": "15 December 2026",
+    "dateIso": "2026-12-15",
+    "formattedDate": "15 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "15-December",
+    "problemFolder": "1992-Find-All-Groups-of-Farmland",
+    "folderPath": "solutions/December/15-December/1992-Find-All-Groups-of-Farmland",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+    "leetcodeUrl": "https://leetcode.com/problems/find-all-groups-of-farmland/",
+    "youtubeUrl": "https://youtu.be/iSQAhlDX5s8",
+    "tags": [
+      "Array",
+      "Matrix"
+    ],
+    "summary": "Find top-left and bottom-right coordinates of all disjoint rectangular farmland groups in an m x n binary matrix using O(1) auxiliary space.",
+    "approach": "Scan the grid and detect each rectangle's top-left corner (land[i][j] == 1 with 0 or boundary above and left), then walk down and right along its edges to find [i, j, r, c] without modifying land or using visited[][].",
+    "timeComplexity": "O(m * n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/15-December/1992-Find-All-Groups-of-Farmland/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/15-December/1992-Find-All-Groups-of-Farmland/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/15-December/1992-Find-All-Groups-of-Farmland/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/15-December/1992-Find-All-Groups-of-Farmland/solution.js"
+      }
+    }
+  },
+  {
     "id": "2088",
     "title": "Count Fertile Pyramids in a Land",
     "slug": "count-fertile-pyramids-in-a-land",

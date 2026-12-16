@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **15** | Days 01 – 15 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **16** | Days 01 – 16 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **2** | Problems #3884, #1844 |
-| 🟡 **Medium Problems** | **9** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992 |
+| 🟡 **Medium Problems** | **10** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738 |
 | 🔴 **Hard Problems** | **4** | Problems #1203, #2097, #2301, #2088 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **15 / 15** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **16 / 16** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3738** | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | <span style="color:#ffc400">**Medium**</span> | 16 Dec 2026 | [Java](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/Solution.java) | [Python](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.py) | [C++](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.cpp) | [JS](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.js) | [Watch Video](https://youtu.be/qEwi1FIReyg) | [📁 16-December](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) |
 | **1992** | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | <span style="color:#ffc400">**Medium**</span> | 15 Dec 2026 | [Java](./15-December/1992-Find-All-Groups-of-Farmland/Solution.java) | [Python](./15-December/1992-Find-All-Groups-of-Farmland/solution.py) | [C++](./15-December/1992-Find-All-Groups-of-Farmland/solution.cpp) | [JS](./15-December/1992-Find-All-Groups-of-Farmland/solution.js) | [Watch Video](https://youtu.be/iSQAhlDX5s8) | [📁 15-December](./15-December/1992-Find-All-Groups-of-Farmland/) |
 | **2088** | [Count Fertile Pyramids in a Land](https://leetcode.com/problems/count-fertile-pyramids-in-a-land/) | <span style="color:#ff375f">**Hard**</span> | 14 Dec 2026 | [Java](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/Solution.java) | [Python](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.py) | [C++](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.cpp) | [JS](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/solution.js) | [Watch Video](https://youtu.be/DdbJKYknvHg) | [📁 14-December](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/) |
 | **1844** | [Replace All Digits with Characters](https://leetcode.com/problems/replace-all-digits-with-characters/) | <span style="color:#00b8a3">**Easy**</span> | 13 Dec 2026 | [Java](./13-December/1844-Replace-All-Digits-with-Characters/Solution.java) | [Python](./13-December/1844-Replace-All-Digits-with-Characters/solution.py) | [C++](./13-December/1844-Replace-All-Digits-with-Characters/solution.cpp) | [JS](./13-December/1844-Replace-All-Digits-with-Characters/solution.js) | [Watch Video](https://youtu.be/S-3RGeNhOWU) | [📁 13-December](./13-December/1844-Replace-All-Digits-with-Characters/) |
@@ -54,6 +55,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[16 December 2026](./16-December/)**: [#3738 Longest Non-Decreasing Subarray After Replacing at Most One Element](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[15 December 2026](./15-December/)**: [#1992 Find All Groups of Farmland](./15-December/1992-Find-All-Groups-of-Farmland/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[14 December 2026](./14-December/)**: [#2088 Count Fertile Pyramids in a Land](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[13 December 2026](./13-December/)**: [#1844 Replace All Digits with Characters](./13-December/1844-Replace-All-Digits-with-Characters/) — <span style="color:#00b8a3">Easy</span>
@@ -74,12 +76,12 @@
 
 ## 🏷️ Problem Categories & Tags in December
 
-- **Array**: [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Array**: [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Binary Search**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
-- **Dynamic Programming**: [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
+- **Dynamic Programming**: [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)

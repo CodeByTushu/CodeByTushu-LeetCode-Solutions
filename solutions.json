@@ -1,5 +1,54 @@
 [
   {
+    "id": "3872",
+    "title": "Longest Arithmetic Sequence After Changing At Most One Element",
+    "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",
+    "date": "17 December 2026",
+    "dateIso": "2026-12-17",
+    "formattedDate": "17 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "17-December",
+    "problemFolder": "3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element",
+    "folderPath": "solutions/December/17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "leetcodeUrl": "https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/",
+    "youtubeUrl": "https://youtu.be/ZqIlg5uEs0U",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix / Suffix Precomputation"
+    ],
+    "summary": "Find the maximum length of an arithmetic subarray after changing at most one element using prefix and suffix arithmetic run-length DP in O(n) time and space.",
+    "approach": "Precompute left[i] (longest arithmetic run ending at i) and right[i] (longest starting at i). For each index i, try extending left[i - 1] + 1, right[i + 1] + 1, or bridging both sides when (nums[i + 1] - nums[i - 1]) is even.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.js"
+      }
+    }
+  },
+  {
     "id": "3738",
     "title": "Longest Non-Decreasing Subarray After Replacing at Most One Element",
     "slug": "longest-non-decreasing-subarray-after-replacing-at-most-one-element",

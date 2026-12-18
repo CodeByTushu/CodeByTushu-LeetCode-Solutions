@@ -1,5 +1,54 @@
 [
   {
+    "id": "3500",
+    "title": "Minimum Cost to Divide Array Into Subarrays",
+    "slug": "minimum-cost-to-divide-array-into-subarrays",
+    "date": "18 December 2026",
+    "dateIso": "2026-12-18",
+    "formattedDate": "18 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "18-December",
+    "problemFolder": "3500-Minimum-Cost-to-Divide-Array-Into-Subarrays",
+    "folderPath": "solutions/December/18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/",
+    "youtubeUrl": "https://youtu.be/slJ071EObnA",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Prefix Sum"
+    ],
+    "summary": "Find the minimum total cost to divide nums into contiguous subarrays using 1D DP with suffix cost shifting and prefix sums in O(n^2) time and O(n) space.",
+    "approach": "Precompute prefix sums P for nums and C for cost. Using suffix cost shifting, each split at j adds k * (C[n] - C[j]), eliminating the subarray index dimension and reducing to dp[j] = min_{r > j}(P[r] * (C[r] - C[j]) + k * (C[n] - C[j]) + dp[r]).",
+    "timeComplexity": "O(n^2)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.js"
+      }
+    }
+  },
+  {
     "id": "3872",
     "title": "Longest Arithmetic Sequence After Changing At Most One Element",
     "slug": "longest-arithmetic-sequence-after-changing-at-most-one-element",

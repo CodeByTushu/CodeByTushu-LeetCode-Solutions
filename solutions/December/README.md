@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **17** | Days 01 – 17 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **18** | Days 01 – 18 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **2** | Problems #3884, #1844 |
 | 🟡 **Medium Problems** | **11** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872 |
-| 🔴 **Hard Problems** | **4** | Problems #1203, #2097, #2301, #2088 |
+| 🔴 **Hard Problems** | **5** | Problems #1203, #2097, #2301, #2088, #3500 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **17 / 17** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **18 / 18** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3500** | [Minimum Cost to Divide Array Into Subarrays](https://leetcode.com/problems/minimum-cost-to-divide-array-into-subarrays/) | <span style="color:#ff375f">**Hard**</span> | 18 Dec 2026 | [Java](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/Solution.java) | [Python](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.py) | [C++](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.cpp) | [JS](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/solution.js) | [Watch Video](https://youtu.be/slJ071EObnA) | [📁 18-December](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/) |
 | **3872** | [Longest Arithmetic Sequence After Changing At Most One Element](https://leetcode.com/problems/longest-arithmetic-sequence-after-changing-at-most-one-element/) | <span style="color:#ffc400">**Medium**</span> | 17 Dec 2026 | [Java](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/Solution.java) | [Python](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.py) | [C++](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.cpp) | [JS](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/solution.js) | [Watch Video](https://youtu.be/ZqIlg5uEs0U) | [📁 17-December](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/) |
 | **3738** | [Longest Non-Decreasing Subarray After Replacing at Most One Element](https://leetcode.com/problems/longest-non-decreasing-subarray-after-replacing-at-most-one-element/) | <span style="color:#ffc400">**Medium**</span> | 16 Dec 2026 | [Java](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/Solution.java) | [Python](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.py) | [C++](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.cpp) | [JS](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/solution.js) | [Watch Video](https://youtu.be/qEwi1FIReyg) | [📁 16-December](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) |
 | **1992** | [Find All Groups of Farmland](https://leetcode.com/problems/find-all-groups-of-farmland/) | <span style="color:#ffc400">**Medium**</span> | 15 Dec 2026 | [Java](./15-December/1992-Find-All-Groups-of-Farmland/Solution.java) | [Python](./15-December/1992-Find-All-Groups-of-Farmland/solution.py) | [C++](./15-December/1992-Find-All-Groups-of-Farmland/solution.cpp) | [JS](./15-December/1992-Find-All-Groups-of-Farmland/solution.js) | [Watch Video](https://youtu.be/iSQAhlDX5s8) | [📁 15-December](./15-December/1992-Find-All-Groups-of-Farmland/) |
@@ -56,6 +57,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[18 December 2026](./18-December/)**: [#3500 Minimum Cost to Divide Array Into Subarrays](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[17 December 2026](./17-December/)**: [#3872 Longest Arithmetic Sequence After Changing At Most One Element](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[16 December 2026](./16-December/)**: [#3738 Longest Non-Decreasing Subarray After Replacing at Most One Element](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[15 December 2026](./15-December/)**: [#1992 Find All Groups of Farmland](./15-December/1992-Find-All-Groups-of-Farmland/) — <span style="color:#ffc400">Medium</span>
@@ -78,12 +80,12 @@
 
 ## 🏷️ Problem Categories & Tags in December
 
-- **Array**: [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Array**: [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Binary Search**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
-- **Dynamic Programming**: [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
+- **Dynamic Programming**: [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
@@ -91,7 +93,7 @@
 - **Math**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)
 - **Matrix**: [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Number Theory**: [#1201](./01-December/1201-Ugly-Number-III/)
-- **Prefix Sum**: [#2256](./08-December/2256-Minimum-Average-Difference/)
+- **Prefix Sum**: [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#2256](./08-December/2256-Minimum-Average-Difference/)
 - **Simulation**: [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
 - **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#1202](./02-December/1202-Smallest-String-With-Swaps/)

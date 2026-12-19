@@ -1,5 +1,53 @@
 [
   {
+    "id": "1961",
+    "title": "Check If String Is a Prefix of Array",
+    "slug": "check-if-string-is-a-prefix-of-array",
+    "date": "19 December 2026",
+    "dateIso": "2026-12-19",
+    "formattedDate": "19 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "19-December",
+    "problemFolder": "1961-Check-If-String-Is-a-Prefix-of-Array",
+    "folderPath": "solutions/December/19-December/1961-Check-If-String-Is-a-Prefix-of-Array",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "leetcodeUrl": "https://leetcode.com/problems/check-if-string-is-a-prefix-of-array/",
+    "youtubeUrl": "https://youtu.be/cWlXT2WluYo",
+    "tags": [
+      "Array",
+      "String"
+    ],
+    "summary": "Check whether string s can be formed by concatenating the first k words of an array using incremental StringBuilder concatenation with early length checks.",
+    "approach": "Append words one by one into a StringBuilder. Return false immediately if built length exceeds s.length(), or return built.equals(s) as soon as lengths match.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/19-December/1961-Check-If-String-Is-a-Prefix-of-Array/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/19-December/1961-Check-If-String-Is-a-Prefix-of-Array/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/19-December/1961-Check-If-String-Is-a-Prefix-of-Array/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/19-December/1961-Check-If-String-Is-a-Prefix-of-Array/solution.js"
+      }
+    }
+  },
+  {
     "id": "3500",
     "title": "Minimum Cost to Divide Array Into Subarrays",
     "slug": "minimum-cost-to-divide-array-into-subarrays",

@@ -1,5 +1,54 @@
 [
   {
+    "id": "2104",
+    "title": "Sum of Subarray Ranges",
+    "slug": "sum-of-subarray-ranges",
+    "date": "20 December 2026",
+    "dateIso": "2026-12-20",
+    "formattedDate": "20 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "20-December",
+    "problemFolder": "2104-Sum-of-Subarray-Ranges",
+    "folderPath": "solutions/December/20-December/2104-Sum-of-Subarray-Ranges",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "leetcodeUrl": "https://leetcode.com/problems/sum-of-subarray-ranges/",
+    "youtubeUrl": "https://youtu.be/NtIfK33-G-A",
+    "tags": [
+      "Array",
+      "Stack",
+      "Monotonic Stack"
+    ],
+    "summary": "Compute the sum of (max - min) over all subarrays in O(n) time by decomposing into sumOfMax - sumOfMin via monotonic stacks.",
+    "approach": "Use monotonic decreasing and increasing stacks to find left[i] and right[i] subarray boundaries for each element as maximum and minimum, summing nums[i] * left[i] * right[i] in O(n) time.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/20-December/2104-Sum-of-Subarray-Ranges/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/20-December/2104-Sum-of-Subarray-Ranges/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/20-December/2104-Sum-of-Subarray-Ranges/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/20-December/2104-Sum-of-Subarray-Ranges/solution.js"
+      }
+    }
+  },
+  {
     "id": "1961",
     "title": "Check If String Is a Prefix of Array",
     "slug": "check-if-string-is-a-prefix-of-array",

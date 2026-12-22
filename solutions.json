@@ -1,5 +1,55 @@
 [
   {
+    "id": "3545",
+    "title": "Minimum Deletions for At Most K Distinct Characters",
+    "slug": "minimum-deletions-for-at-most-k-distinct-characters",
+    "date": "22 December 2026",
+    "dateIso": "2026-12-22",
+    "formattedDate": "22 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "22-December",
+    "problemFolder": "3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters",
+    "folderPath": "solutions/December/22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/",
+    "youtubeUrl": "https://youtu.be/sfpBf9RTeSU",
+    "tags": [
+      "String",
+      "Greedy",
+      "Sorting",
+      "Hash Table"
+    ],
+    "summary": "Find the minimum character deletions needed so string s has at most k distinct characters using frequency counting and greedy sorting in O(n) time and O(1) space.",
+    "approach": "Count frequencies of lowercase letters in an int[26] array, collect non-zero counts, sort them ascending, and sum the smallest (distinct - k) frequencies.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.js"
+      }
+    }
+  },
+  {
     "id": "2060",
     "title": "Check if an Original String Exists Given Two Encoded Strings",
     "slug": "check-if-an-original-string-exists-given-two-encoded-strings",

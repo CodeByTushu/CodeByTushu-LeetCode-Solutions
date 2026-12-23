@@ -1,5 +1,54 @@
 [
   {
+    "id": "2262",
+    "title": "Total Appeal of A String",
+    "slug": "total-appeal-of-a-string",
+    "date": "23 December 2026",
+    "dateIso": "2026-12-23",
+    "formattedDate": "23 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "23-December",
+    "problemFolder": "2262-Total-Appeal-of-A-String",
+    "folderPath": "solutions/December/23-December/2262-Total-Appeal-of-A-String",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+    "leetcodeUrl": "https://leetcode.com/problems/total-appeal-of-a-string/",
+    "youtubeUrl": "https://youtu.be/ztc83ZPQrVM",
+    "tags": [
+      "Hash Table",
+      "String",
+      "Dynamic Programming"
+    ],
+    "summary": "Compute the sum of distinct character counts across all substrings in O(n) time and O(1) space using the contribution technique and last-seen positions.",
+    "approach": "Track last[c], the previous index of each character c (initialized to -1). At each index i, s[i] is the first occurrence of c in exactly (i - last[c]) * (n - i) substrings. Add this contribution to ans and update last[c] = i.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/23-December/2262-Total-Appeal-of-A-String/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/23-December/2262-Total-Appeal-of-A-String/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/23-December/2262-Total-Appeal-of-A-String/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/23-December/2262-Total-Appeal-of-A-String/solution.js"
+      }
+    }
+  },
+  {
     "id": "3545",
     "title": "Minimum Deletions for At Most K Distinct Characters",
     "slug": "minimum-deletions-for-at-most-k-distinct-characters",

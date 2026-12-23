@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **22** | Days 01 – 22 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **23** | Days 01 – 23 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **4** | Problems #3884, #1844, #1961, #3545 |
 | 🟡 **Medium Problems** | **12** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872, #2104 |
-| 🔴 **Hard Problems** | **6** | Problems #1203, #2097, #2301, #2088, #3500, #2060 |
+| 🔴 **Hard Problems** | **7** | Problems #1203, #2097, #2301, #2088, #3500, #2060, #2262 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **22 / 22** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **23 / 23** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **2262** | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | <span style="color:#ff375f">**Hard**</span> | 23 Dec 2026 | [Java](./23-December/2262-Total-Appeal-of-A-String/Solution.java) | [Python](./23-December/2262-Total-Appeal-of-A-String/solution.py) | [C++](./23-December/2262-Total-Appeal-of-A-String/solution.cpp) | [JS](./23-December/2262-Total-Appeal-of-A-String/solution.js) | [Watch Video](https://youtu.be/ztc83ZPQrVM) | [📁 23-December](./23-December/2262-Total-Appeal-of-A-String/) |
 | **3545** | [Minimum Deletions for At Most K Distinct Characters](https://leetcode.com/problems/minimum-deletions-for-at-most-k-distinct-characters/) | <span style="color:#00b8a3">**Easy**</span> | 22 Dec 2026 | [Java](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/Solution.java) | [Python](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.py) | [C++](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.cpp) | [JS](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/solution.js) | [Watch Video](https://youtu.be/sfpBf9RTeSU) | [📁 22-December](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/) |
 | **2060** | [Check if an Original String Exists Given Two Encoded Strings](https://leetcode.com/problems/check-if-an-original-string-exists-given-two-encoded-strings/) | <span style="color:#ff375f">**Hard**</span> | 21 Dec 2026 | [Java](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/Solution.java) | [Python](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/solution.py) | [C++](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/solution.cpp) | [JS](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/solution.js) | [Watch Video](https://youtu.be/X5H3dKBx3yw) | [📁 21-December](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/) |
 | **2104** | [Sum of Subarray Ranges](https://leetcode.com/problems/sum-of-subarray-ranges/) | <span style="color:#ffc400">**Medium**</span> | 20 Dec 2026 | [Java](./20-December/2104-Sum-of-Subarray-Ranges/Solution.java) | [Python](./20-December/2104-Sum-of-Subarray-Ranges/solution.py) | [C++](./20-December/2104-Sum-of-Subarray-Ranges/solution.cpp) | [JS](./20-December/2104-Sum-of-Subarray-Ranges/solution.js) | [Watch Video](https://youtu.be/NtIfK33-G-A) | [📁 20-December](./20-December/2104-Sum-of-Subarray-Ranges/) |
@@ -61,6 +62,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[23 December 2026](./23-December/)**: [#2262 Total Appeal of A String](./23-December/2262-Total-Appeal-of-A-String/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[22 December 2026](./22-December/)**: [#3545 Minimum Deletions for At Most K Distinct Characters](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[21 December 2026](./21-December/)**: [#2060 Check if an Original String Exists Given Two Encoded Strings](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[20 December 2026](./20-December/)**: [#2104 Sum of Subarray Ranges](./20-December/2104-Sum-of-Subarray-Ranges/) — <span style="color:#ffc400">Medium</span>
@@ -93,11 +95,11 @@
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
-- **Dynamic Programming**: [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
+- **Dynamic Programming**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
-- **Hash Table**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
+- **Hash Table**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Math**: [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)
 - **Matrix**: [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Monotonic Stack**: [#2104](./20-December/2104-Sum-of-Subarray-Ranges/)
@@ -107,7 +109,7 @@
 - **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#2104](./20-December/2104-Sum-of-Subarray-Ranges/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
-- **String**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#1961](./19-December/1961-Check-If-String-Is-a-Prefix-of-Array/), [#1844](./13-December/1844-Replace-All-Digits-with-Characters/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2301](./09-December/2301-Match-Substring-After-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **String**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#1961](./19-December/1961-Check-If-String-Is-a-Prefix-of-Array/), [#1844](./13-December/1844-Replace-All-Digits-with-Characters/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2301](./09-December/2301-Match-Substring-After-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **String Matching**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Topological Sort**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Two Pointers**: [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#3884](./04-December/3884-First-Matching-Character-From-Both-Ends/)

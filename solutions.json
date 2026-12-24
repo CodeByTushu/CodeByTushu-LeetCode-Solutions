@@ -1,5 +1,53 @@
 [
   {
+    "id": "319",
+    "title": "Bulb Switcher",
+    "slug": "bulb-switcher",
+    "date": "24 December 2026",
+    "dateIso": "2026-12-24",
+    "formattedDate": "24 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "24-December",
+    "problemFolder": "319-Bulb-Switcher",
+    "folderPath": "solutions/December/24-December/319-Bulb-Switcher",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/bulb-switcher/",
+    "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher/",
+    "youtubeUrl": "https://youtu.be/Vx8mOipaO5o",
+    "tags": [
+      "Math",
+      "Number Theory"
+    ],
+    "summary": "Count how many bulbs remain on after n toggle rounds in O(1) time and O(1) space by returning floor(sqrt(n)).",
+    "approach": "Only bulbs with an odd number of divisors remain on after n rounds, which are precisely the perfect squares in [1, n]. Return (int) Math.sqrt(n).",
+    "timeComplexity": "O(1)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/24-December/319-Bulb-Switcher/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/24-December/319-Bulb-Switcher/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/24-December/319-Bulb-Switcher/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/24-December/319-Bulb-Switcher/solution.js"
+      }
+    }
+  },
+  {
     "id": "2262",
     "title": "Total Appeal of A String",
     "slug": "total-appeal-of-a-string",

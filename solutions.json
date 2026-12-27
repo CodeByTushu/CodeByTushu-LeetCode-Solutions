@@ -1,5 +1,53 @@
 [
   {
+    "id": "672",
+    "title": "Bulb Switcher II",
+    "slug": "bulb-switcher-ii",
+    "date": "25 December 2026",
+    "dateIso": "2026-12-25",
+    "formattedDate": "25 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "25-December",
+    "problemFolder": "672-Bulb-Switcher-II",
+    "folderPath": "solutions/December/25-December/672-Bulb-Switcher-II",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+    "leetcodeUrl": "https://leetcode.com/problems/bulb-switcher-ii/",
+    "youtubeUrl": "https://youtu.be/b3fppn4-eik",
+    "tags": [
+      "Math",
+      "Bit Manipulation"
+    ],
+    "summary": "Determine the number of distinct bulb states after exact presses using XOR parity and periodicity in O(1) time and O(1) space.",
+    "approach": "Because button presses are self-inverse and repeat with period 6, only the first 3 bulbs determine the entire state. Evaluate exact small cases (presses == 0, n == 1, n == 2, n >= 3) in O(1).",
+    "timeComplexity": "O(1)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/25-December/672-Bulb-Switcher-II/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/25-December/672-Bulb-Switcher-II/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/25-December/672-Bulb-Switcher-II/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/25-December/672-Bulb-Switcher-II/solution.js"
+      }
+    }
+  },
+  {
     "id": "319",
     "title": "Bulb Switcher",
     "slug": "bulb-switcher",

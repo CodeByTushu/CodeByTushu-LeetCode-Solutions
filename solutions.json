@@ -1,5 +1,53 @@
 [
   {
+    "id": "3842",
+    "title": "Toggle Light Bulbs",
+    "slug": "toggle-light-bulbs",
+    "date": "26 December 2026",
+    "dateIso": "2026-12-26",
+    "formattedDate": "26 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "26-December",
+    "problemFolder": "3842-Toggle-Light-Bulbs",
+    "folderPath": "solutions/December/26-December/3842-Toggle-Light-Bulbs",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "leetcodeUrl": "https://leetcode.com/problems/toggle-light-bulbs/",
+    "youtubeUrl": "",
+    "tags": [
+      "Array",
+      "Simulation"
+    ],
+    "summary": "Return all bulb numbers from 1 to 100 that remain on after toggling each listed bulb using a fixed-size boolean array in O(n) time and O(1) auxiliary space.",
+    "approach": "Maintain a boolean[101] array initialized to false. Flip on[b] = !on[b] for each b in bulbs, then scan i from 1 to 100 in ascending order to collect all bulbs where on[i] is true.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/26-December/3842-Toggle-Light-Bulbs/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.js"
+      }
+    }
+  },
+  {
     "id": "672",
     "title": "Bulb Switcher II",
     "slug": "bulb-switcher-ii",

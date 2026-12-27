@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **26** | Days 01 – 26 December completed (Active Series 🚀) |
-| 🟢 **Easy Problems** | **5** | Problems #3884, #1844, #1961, #3545, #3842 |
+| **Total Solved Problems** | **27** | Days 01 – 27 December completed (Active Series 🚀) |
+| 🟢 **Easy Problems** | **6** | Problems #3884, #1844, #1961, #3545, #3842, #3894 |
 | 🟡 **Medium Problems** | **14** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872, #2104, #319, #672 |
 | 🔴 **Hard Problems** | **7** | Problems #1203, #2097, #2301, #2088, #3500, #2060, #2262 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **26 / 26** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **27 / 27** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3894** | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | <span style="color:#00b8a3">**Easy**</span> | 27 Dec 2026 | [Java](./27-December/3894-Traffic-Signal-Color/Solution.java) | [Python](./27-December/3894-Traffic-Signal-Color/solution.py) | [C++](./27-December/3894-Traffic-Signal-Color/solution.cpp) | [JS](./27-December/3894-Traffic-Signal-Color/solution.js) | [Watch Video](https://youtu.be/nG46p9SvPv0) | [📁 27-December](./27-December/3894-Traffic-Signal-Color/) |
 | **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./26-December/3842-Toggle-Light-Bulbs/solution.js) | [Watch Video](https://youtu.be/BzFsqjo7mTs?si=Y8tMBjfXsF5vULgl) | [📁 26-December](./26-December/3842-Toggle-Light-Bulbs/) |
 | **672** | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | <span style="color:#ffc400">**Medium**</span> | 25 Dec 2026 | [Java](./25-December/672-Bulb-Switcher-II/Solution.java) | [Python](./25-December/672-Bulb-Switcher-II/solution.py) | [C++](./25-December/672-Bulb-Switcher-II/solution.cpp) | [JS](./25-December/672-Bulb-Switcher-II/solution.js) | [Watch Video](https://youtu.be/b3fppn4-eik) | [📁 25-December](./25-December/672-Bulb-Switcher-II/) |
 | **319** | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | <span style="color:#ffc400">**Medium**</span> | 24 Dec 2026 | [Java](./24-December/319-Bulb-Switcher/Solution.java) | [Python](./24-December/319-Bulb-Switcher/solution.py) | [C++](./24-December/319-Bulb-Switcher/solution.cpp) | [JS](./24-December/319-Bulb-Switcher/solution.js) | [Watch Video](https://youtu.be/Vx8mOipaO5o) | [📁 24-December](./24-December/319-Bulb-Switcher/) |
@@ -65,6 +66,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[27 December 2026](./27-December/)**: [#3894 Traffic Signal Color](./27-December/3894-Traffic-Signal-Color/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[26 December 2026](./26-December/)**: [#3842 Toggle Light Bulbs](./26-December/3842-Toggle-Light-Bulbs/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[25 December 2026](./25-December/)**: [#672 Bulb Switcher II](./25-December/672-Bulb-Switcher-II/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[24 December 2026](./24-December/)**: [#319 Bulb Switcher](./24-December/319-Bulb-Switcher/) — <span style="color:#ffc400">Medium</span>
@@ -107,12 +109,12 @@
 - **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
 - **Hash Table**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
-- **Math**: [#672](./25-December/672-Bulb-Switcher-II/), [#319](./24-December/319-Bulb-Switcher/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)
+- **Math**: [#3894](./27-December/3894-Traffic-Signal-Color/), [#672](./25-December/672-Bulb-Switcher-II/), [#319](./24-December/319-Bulb-Switcher/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)
 - **Matrix**: [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Monotonic Stack**: [#2104](./20-December/2104-Sum-of-Subarray-Ranges/)
 - **Number Theory**: [#319](./24-December/319-Bulb-Switcher/), [#1201](./01-December/1201-Ugly-Number-III/)
 - **Prefix Sum**: [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#2256](./08-December/2256-Minimum-Average-Difference/)
-- **Simulation**: [#3842](./26-December/3842-Toggle-Light-Bulbs/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
+- **Simulation**: [#3894](./27-December/3894-Traffic-Signal-Color/), [#3842](./26-December/3842-Toggle-Light-Bulbs/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)
 - **Sliding Window**: [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Sorting**: [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Stack**: [#2104](./20-December/2104-Sum-of-Subarray-Ranges/), [#3561](./05-December/3561-Resulting-String-After-Adjacent-Removals/)

@@ -1,5 +1,53 @@
 [
   {
+    "id": "3894",
+    "title": "Traffic Signal Color",
+    "slug": "traffic-signal-color",
+    "date": "27 December 2026",
+    "dateIso": "2026-12-27",
+    "formattedDate": "27 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "27-December",
+    "problemFolder": "3894-Traffic-Signal-Color",
+    "folderPath": "solutions/December/27-December/3894-Traffic-Signal-Color",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/traffic-signal-color/",
+    "leetcodeUrl": "https://leetcode.com/problems/traffic-signal-color/",
+    "youtubeUrl": "https://youtu.be/nG46p9SvPv0",
+    "tags": [
+      "Math",
+      "Simulation"
+    ],
+    "summary": "Determine the traffic signal state ('Green', 'Orange', 'Red', or 'Invalid') from the remaining timer in O(1) time and O(1) space.",
+    "approach": "Evaluate the three mutually exclusive rules directly: timer == 0 returns 'Green', timer == 30 returns 'Orange', 30 < timer <= 90 returns 'Red', otherwise 'Invalid'.",
+    "timeComplexity": "O(1)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/27-December/3894-Traffic-Signal-Color/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/27-December/3894-Traffic-Signal-Color/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/27-December/3894-Traffic-Signal-Color/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/27-December/3894-Traffic-Signal-Color/solution.js"
+      }
+    }
+  },
+  {
     "id": "3842",
     "title": "Toggle Light Bulbs",
     "slug": "toggle-light-bulbs",

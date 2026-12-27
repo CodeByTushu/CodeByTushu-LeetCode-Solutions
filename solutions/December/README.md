@@ -26,7 +26,7 @@
 | 🟡 **Medium Problems** | **14** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872, #2104, #319, #672 |
 | 🔴 **Hard Problems** | **7** | Problems #1203, #2097, #2301, #2088, #3500, #2060, #2262 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **25 / 26** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **26 / 26** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,7 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./26-December/3842-Toggle-Light-Bulbs/solution.js) | Coming Soon | [📁 26-December](./26-December/3842-Toggle-Light-Bulbs/) |
+| **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./26-December/3842-Toggle-Light-Bulbs/solution.js) | [Watch Video](https://youtu.be/BzFsqjo7mTs?si=Y8tMBjfXsF5vULgl) | [📁 26-December](./26-December/3842-Toggle-Light-Bulbs/) |
 | **672** | [Bulb Switcher II](https://leetcode.com/problems/bulb-switcher-ii/) | <span style="color:#ffc400">**Medium**</span> | 25 Dec 2026 | [Java](./25-December/672-Bulb-Switcher-II/Solution.java) | [Python](./25-December/672-Bulb-Switcher-II/solution.py) | [C++](./25-December/672-Bulb-Switcher-II/solution.cpp) | [JS](./25-December/672-Bulb-Switcher-II/solution.js) | [Watch Video](https://youtu.be/b3fppn4-eik) | [📁 25-December](./25-December/672-Bulb-Switcher-II/) |
 | **319** | [Bulb Switcher](https://leetcode.com/problems/bulb-switcher/) | <span style="color:#ffc400">**Medium**</span> | 24 Dec 2026 | [Java](./24-December/319-Bulb-Switcher/Solution.java) | [Python](./24-December/319-Bulb-Switcher/solution.py) | [C++](./24-December/319-Bulb-Switcher/solution.cpp) | [JS](./24-December/319-Bulb-Switcher/solution.js) | [Watch Video](https://youtu.be/Vx8mOipaO5o) | [📁 24-December](./24-December/319-Bulb-Switcher/) |
 | **2262** | [Total Appeal of A String](https://leetcode.com/problems/total-appeal-of-a-string/) | <span style="color:#ff375f">**Hard**</span> | 23 Dec 2026 | [Java](./23-December/2262-Total-Appeal-of-A-String/Solution.java) | [Python](./23-December/2262-Total-Appeal-of-A-String/solution.py) | [C++](./23-December/2262-Total-Appeal-of-A-String/solution.cpp) | [JS](./23-December/2262-Total-Appeal-of-A-String/solution.js) | [Watch Video](https://youtu.be/ztc83ZPQrVM) | [📁 23-December](./23-December/2262-Total-Appeal-of-A-String/) |

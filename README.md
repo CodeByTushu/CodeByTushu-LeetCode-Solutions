@@ -22,7 +22,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Notes |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./solutions/December/26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.js) | Coming Soon | [README](./solutions/December/26-December/3842-Toggle-Light-Bulbs/README.md) |
+| **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./solutions/December/26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./solutions/December/26-December/3842-Toggle-Light-Bulbs/solution.js) | [Watch Video](https://youtu.be/BzFsqjo7mTs?si=Y8tMBjfXsF5vULgl) | [README](./solutions/December/26-December/3842-Toggle-Light-Bulbs/README.md) |
 
 <p align="center">
   <a href="./solutions/December/">

@@ -2,7 +2,7 @@
 
 **Difficulty:** 🟢 Easy  
 **LeetCode Link:** [https://leetcode.com/problems/toggle-light-bulbs/](https://leetcode.com/problems/toggle-light-bulbs/)  
-**Video Walkthrough:** Coming Soon  
+**Video Walkthrough:** [Watch on YouTube](https://youtu.be/BzFsqjo7mTs?si=Y8tMBjfXsF5vULgl)  
 **Author:** CodeByTushu  
 
 ---

@@ -1,5 +1,54 @@
 [
   {
+    "id": "3964",
+    "title": "Minimum Lights to Illuminate a Road",
+    "slug": "minimum-lights-to-illuminate-a-road",
+    "date": "28 December 2026",
+    "dateIso": "2026-12-28",
+    "formattedDate": "28 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "28-December",
+    "problemFolder": "3964-Minimum-Lights-to-Illuminate-a-Road",
+    "folderPath": "solutions/December/28-December/3964-Minimum-Lights-to-Illuminate-a-Road",
+    "difficulty": "Medium",
+    "problemUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "leetcodeUrl": "https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/",
+    "youtubeUrl": "https://youtu.be/NDNy6uIO5g4",
+    "tags": [
+      "Array",
+      "Prefix Sum",
+      "Greedy"
+    ],
+    "summary": "Find the minimum number of additional radius-1 lights needed to illuminate the entire road using a difference array, prefix sum coverage sweep, and greedy placement in O(n) time and O(n) space.",
+    "approach": "Mark existing light intervals [max(0, i - lights[i]), min(n - 1, i + lights[i])] in a difference array, compute coverage with a prefix sum pass, then sweep left to right placing a new light at i + 1 (jumping i += 3) whenever an uncovered position i is encountered.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(n)",
+    "spaceComplexity": "O(n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/28-December/3964-Minimum-Lights-to-Illuminate-a-Road/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.js"
+      }
+    }
+  },
+  {
     "id": "3894",
     "title": "Traffic Signal Color",
     "slug": "traffic-signal-color",

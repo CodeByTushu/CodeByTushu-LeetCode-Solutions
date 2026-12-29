@@ -34,7 +34,7 @@ Select any month below to jump straight to that month's folder and view its date
 | 🍂 **September** | Q3 (Autumn) | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse September Solutions (30 Days)**](./September/) |
 | 🎃 **October** | **Q4 (Autumn)** | **31 Solved** | 🟢 **Complete Series** | [👉 **Browse October Solutions (31 Days)**](./October/) |
 | 🍁 **November** | **Q4 (Late Autumn)** | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse November Solutions (30 Days)**](./November/) |
-| 🎄 **December** | **Q4 (Winter Finale)** | **28 Solved** | 🟢 **Active Series** | [👉 **Browse December Solutions (28 Days)**](./December/) |
+| 🎄 **December** | **Q4 (Winter Finale)** | **29 Solved** | 🟢 **Active Series** | [👉 **Browse December Solutions (29 Days)**](./December/) |
 
 ---
 
@@ -47,9 +47,9 @@ The **December 2026 Daily Series** is actively running! Solutions are solved and
 ### December Quick Highlights:
 - 🟢 **Easy Problems (6):** #3884, #1844, #1961, #3545, #3842, #3894
 - 🟡 **Medium Problems (15):** #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872, #2104, #319, #672, #3964
-- 🔴 **Hard Problems (7):** #1203, #2097, #2301, #2088, #3500, #2060, #2262
+- 🔴 **Hard Problems (8):** #1203, #2097, #2301, #2088, #3500, #2060, #2262, #3530
 - 💻 **Language Coverage:** Java, Python, C++, JavaScript (100%)
-- 🎥 **Video Solutions:** 28 / 28 YouTube walkthroughs attached
+- 🎥 **Video Solutions:** 29 / 29 YouTube walkthroughs attached
 
 ---
 

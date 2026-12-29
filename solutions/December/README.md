@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **28** | Days 01 – 28 December completed (Active Series 🚀) |
+| **Total Solved Problems** | **29** | Days 01 – 29 December completed (Active Series 🚀) |
 | 🟢 **Easy Problems** | **6** | Problems #3884, #1844, #1961, #3545, #3842, #3894 |
 | 🟡 **Medium Problems** | **15** | Problems #1201, #1202, #3561, #2086, #2256, #2295, #3983, #3732, #1992, #3738, #3872, #2104, #319, #672, #3964 |
-| 🔴 **Hard Problems** | **7** | Problems #1203, #2097, #2301, #2088, #3500, #2060, #2262 |
+| 🔴 **Hard Problems** | **8** | Problems #1203, #2097, #2301, #2088, #3500, #2060, #2262, #3530 |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript for every single problem |
-| 🎥 **Video Walkthroughs** | **28 / 28** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **29 / 29** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,6 +34,7 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **3530** | [Maximum Profit from Valid Topological Order in DAG](https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/) | <span style="color:#ff375f">**Hard**</span> | 29 Dec 2026 | [Java](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/Solution.java) | [Python](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.py) | [C++](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.cpp) | [JS](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.js) | [Watch Video](https://youtu.be/jkYlBCYV-8k) | [📁 29-December](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/) |
 | **3964** | [Minimum Lights to Illuminate a Road](https://leetcode.com/problems/minimum-lights-to-illuminate-a-road/) | <span style="color:#ffc400">**Medium**</span> | 28 Dec 2026 | [Java](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/Solution.java) | [Python](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.py) | [C++](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.cpp) | [JS](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/solution.js) | [Watch Video](https://youtu.be/NDNy6uIO5g4) | [📁 28-December](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/) |
 | **3894** | [Traffic Signal Color](https://leetcode.com/problems/traffic-signal-color/) | <span style="color:#00b8a3">**Easy**</span> | 27 Dec 2026 | [Java](./27-December/3894-Traffic-Signal-Color/Solution.java) | [Python](./27-December/3894-Traffic-Signal-Color/solution.py) | [C++](./27-December/3894-Traffic-Signal-Color/solution.cpp) | [JS](./27-December/3894-Traffic-Signal-Color/solution.js) | [Watch Video](https://youtu.be/nG46p9SvPv0) | [📁 27-December](./27-December/3894-Traffic-Signal-Color/) |
 | **3842** | [Toggle Light Bulbs](https://leetcode.com/problems/toggle-light-bulbs/) | <span style="color:#00b8a3">**Easy**</span> | 26 Dec 2026 | [Java](./26-December/3842-Toggle-Light-Bulbs/Solution.java) | [Python](./26-December/3842-Toggle-Light-Bulbs/solution.py) | [C++](./26-December/3842-Toggle-Light-Bulbs/solution.cpp) | [JS](./26-December/3842-Toggle-Light-Bulbs/solution.js) | [Watch Video](https://youtu.be/BzFsqjo7mTs?si=Y8tMBjfXsF5vULgl) | [📁 26-December](./26-December/3842-Toggle-Light-Bulbs/) |
@@ -67,6 +68,7 @@
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[29 December 2026](./29-December/)**: [#3530 Maximum Profit from Valid Topological Order in DAG](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/) — <span style="color:#ff375f">Hard</span>
 - 📍 **[28 December 2026](./28-December/)**: [#3964 Minimum Lights to Illuminate a Road](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/) — <span style="color:#ffc400">Medium</span>
 - 📍 **[27 December 2026](./27-December/)**: [#3894 Traffic Signal Color](./27-December/3894-Traffic-Signal-Color/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[26 December 2026](./26-December/)**: [#3842 Toggle Light Bulbs](./26-December/3842-Toggle-Light-Bulbs/) — <span style="color:#00b8a3">Easy</span>
@@ -100,15 +102,15 @@
 
 ## 🏷️ Problem Categories & Tags in December
 
-- **Array**: [#3964](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/), [#3842](./26-December/3842-Toggle-Light-Bulbs/), [#2104](./20-December/2104-Sum-of-Subarray-Ranges/), [#1961](./19-December/1961-Check-If-String-Is-a-Prefix-of-Array/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Array**: [#3530](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/), [#3964](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/), [#3842](./26-December/3842-Toggle-Light-Bulbs/), [#2104](./20-December/2104-Sum-of-Subarray-Ranges/), [#1961](./19-December/1961-Check-If-String-Is-a-Prefix-of-Array/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#1992](./15-December/1992-Find-All-Groups-of-Farmland/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2256](./08-December/2256-Minimum-Average-Difference/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Binary Search**: [#1201](./01-December/1201-Ugly-Number-III/)
-- **Bit Manipulation**: [#672](./25-December/672-Bulb-Switcher-II/)
+- **Bit Manipulation**: [#3530](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/), [#672](./25-December/672-Bulb-Switcher-II/)
 - **Breadth-First Search**: [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/)
 - **Combinatorics**: [#1201](./01-December/1201-Ugly-Number-III/)
 - **Depth-First Search**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
-- **Dynamic Programming**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
+- **Dynamic Programming**: [#3530](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/), [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#2060](./21-December/2060-Check-if-an-Original-String-Exists-Given-Two-Encoded-Strings/), [#3500](./18-December/3500-Minimum-Cost-to-Divide-Array-Into-Subarrays/), [#3872](./17-December/3872-Longest-Arithmetic-Sequence-After-Changing-At-Most-One-Element/), [#3738](./16-December/3738-Longest-Non-Decreasing-Subarray-After-Replacing-at-Most-One-Element/), [#2088](./14-December/2088-Count-Fertile-Pyramids-in-a-Land/)
 - **Eulerian Circuit**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/)
-- **Graph**: [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
+- **Graph**: [#3530](./29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/), [#2097](./06-December/2097-Valid-Arrangement-of-Pairs/), [#1203](./03-December/1203-Sort-Items-by-Groups-Respecting-Dependencies/), [#1202](./02-December/1202-Smallest-String-With-Swaps/)
 - **Greedy**: [#3964](./28-December/3964-Minimum-Lights-to-Illuminate-a-Road/), [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#3983](./11-December/3983-Subsequence-After-One-Replacement/), [#2086](./07-December/2086-Minimum-Number-of-Food-Buckets-to-Feed-the-Hamsters/)
 - **Hash Table**: [#2262](./23-December/2262-Total-Appeal-of-A-String/), [#3545](./22-December/3545-Minimum-Deletions-for-At-Most-K-Distinct-Characters/), [#2295](./10-December/2295-Replace-Elements-in-an-Array/), [#2301](./09-December/2301-Match-Substring-After-Replacement/)
 - **Math**: [#3894](./27-December/3894-Traffic-Signal-Color/), [#672](./25-December/672-Bulb-Switcher-II/), [#319](./24-December/319-Bulb-Switcher/), [#3732](./12-December/3732-Maximum-Product-of-Three-Elements-After-One-Replacement/), [#1201](./01-December/1201-Ugly-Number-III/)

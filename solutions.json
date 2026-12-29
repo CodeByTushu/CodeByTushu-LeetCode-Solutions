@@ -1,5 +1,56 @@
 [
   {
+    "id": "3530",
+    "title": "Maximum Profit from Valid Topological Order in DAG",
+    "slug": "maximum-profit-from-valid-topological-order-in-dag",
+    "date": "29 December 2026",
+    "dateIso": "2026-12-29",
+    "formattedDate": "29 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "29-December",
+    "problemFolder": "3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG",
+    "folderPath": "solutions/December/29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG",
+    "difficulty": "Hard",
+    "problemUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+    "leetcodeUrl": "https://leetcode.com/problems/maximum-profit-from-valid-topological-order-in-dag/",
+    "youtubeUrl": "https://youtu.be/jkYlBCYV-8k",
+    "tags": [
+      "Array",
+      "Dynamic Programming",
+      "Bit Manipulation",
+      "Graph",
+      "Topological Sort"
+    ],
+    "summary": "Find the maximum profit across all valid topological orderings of a DAG using bitmask dynamic programming over prerequisite bitmasks in O(n * 2^n) time and O(2^n) space.",
+    "approach": "Store each node's prerequisite bitmask in pre[v]. Iterate mask from 0 to (1 << n) - 1; for each reachable state, place any unvisited node v whose prerequisites are satisfied ((pre[v] & mask) == pre[v]) at position popcount(mask) + 1 and maximize dp[mask | (1 << v)].",
+    "timeComplexity": "O(n * 2^n)",
+    "auxiliarySpaceComplexity": "O(2^n)",
+    "spaceComplexity": "O(2^n)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/29-December/3530-Maximum-Profit-from-Valid-Topological-Order-in-DAG/solution.js"
+      }
+    }
+  },
+  {
     "id": "3964",
     "title": "Minimum Lights to Illuminate a Road",
     "slug": "minimum-lights-to-illuminate-a-road",

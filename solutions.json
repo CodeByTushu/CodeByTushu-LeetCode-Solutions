@@ -1,5 +1,55 @@
 [
   {
+    "id": "2053",
+    "title": "Kth Distinct String in an Array",
+    "slug": "kth-distinct-string-in-an-array",
+    "date": "30 December 2026",
+    "dateIso": "2026-12-30",
+    "formattedDate": "30 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "30-December",
+    "problemFolder": "2053-Kth-Distinct-String-in-an-Array",
+    "folderPath": "solutions/December/30-December/2053-Kth-Distinct-String-in-an-Array",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "leetcodeUrl": "https://leetcode.com/problems/kth-distinct-string-in-an-array/",
+    "youtubeUrl": "https://youtu.be/N4tLAMlXIYM",
+    "tags": [
+      "Array",
+      "Hash Table",
+      "String",
+      "Counting"
+    ],
+    "summary": "Find the kth string that appears exactly once in arr while preserving original order using a two-pass hash map frequency count in O(n * L) average time and O(n * L) space.",
+    "approach": "Pass 1 counts occurrences of every string in a hash map. Pass 2 scans arr in original order, decrementing k whenever freq[s] == 1 and returning s when k reaches 0 (otherwise returning an empty string).",
+    "timeComplexity": "O(n * L)",
+    "auxiliarySpaceComplexity": "O(n * L)",
+    "spaceComplexity": "O(n * L)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/30-December/2053-Kth-Distinct-String-in-an-Array/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/30-December/2053-Kth-Distinct-String-in-an-Array/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/30-December/2053-Kth-Distinct-String-in-an-Array/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/30-December/2053-Kth-Distinct-String-in-an-Array/solution.js"
+      }
+    }
+  },
+  {
     "id": "3530",
     "title": "Maximum Profit from Valid Topological Order in DAG",
     "slug": "maximum-profit-from-valid-topological-order-in-dag",

@@ -1,5 +1,52 @@
 [
   {
+    "id": "1791",
+    "title": "Find Center of Star Graph",
+    "slug": "find-center-of-star-graph",
+    "date": "31 December 2026",
+    "dateIso": "2026-12-31",
+    "formattedDate": "31 Dec 2026",
+    "year": "2026",
+    "month": "December",
+    "dayFolder": "31-December",
+    "problemFolder": "1791-Find-Center-of-Star-Graph",
+    "folderPath": "solutions/December/31-December/1791-Find-Center-of-Star-Graph",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+    "leetcodeUrl": "https://leetcode.com/problems/find-center-of-star-graph/",
+    "youtubeUrl": "https://youtu.be/XITAo2UYMdw",
+    "tags": [
+      "Graph"
+    ],
+    "summary": "Find the center node of a star graph in O(1) time and O(1) space by returning the common vertex shared by the first two edges.",
+    "approach": "In any star graph, the center node appears in every edge. Compare the two endpoints of edges[0] against edges[1]; if edges[0][0] matches either endpoint of edges[1], return it, otherwise return edges[0][1].",
+    "timeComplexity": "O(1)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/December/31-December/1791-Find-Center-of-Star-Graph/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.js"
+      }
+    }
+  },
+  {
     "id": "2053",
     "title": "Kth Distinct String in an Array",
     "slug": "kth-distinct-string-in-an-array",

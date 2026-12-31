@@ -25,8 +25,12 @@
 | **1791** | [Find Center of Star Graph](https://leetcode.com/problems/find-center-of-star-graph/) | <span style="color:#00b8a3">**Easy**</span> | 31 Dec 2026 | [Java](./solutions/December/31-December/1791-Find-Center-of-Star-Graph/Solution.java) | [Python](./solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.py) | [C++](./solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.cpp) | [JS](./solutions/December/31-December/1791-Find-Center-of-Star-Graph/solution.js) | [Watch Video](https://youtu.be/XITAo2UYMdw) | [README](./solutions/December/31-December/1791-Find-Center-of-Star-Graph/README.md) |
 
 <p align="center">
+  <a href="./solutions/2027/">
+    <img src="https://img.shields.io/badge/🚀_Open_2027_Series_(Starts_01_Jan)-0ea5e9?style=for-the-badge&logo=codeforces&logoColor=white" alt="Open 2027 Archive"/>
+  </a>
+  &nbsp;
   <a href="./solutions/December/">
-    <img src="https://img.shields.io/badge/🎄_Open_December_2026_Archive_(Complete_31%2F31)-10b981?style=for-the-badge&logo=codeforces&logoColor=white" alt="Open December Archive"/>
+    <img src="https://img.shields.io/badge/✅_2026_Archive_(365%2F365_Complete)-10b981?style=for-the-badge&logo=github&logoColor=white" alt="Open 2026 December Archive"/>
   </a>
 </p>
 
@@ -159,7 +163,28 @@ Every problem in this repository is solved across **four industry-standard langu
 
 Daily LeetCode solutions are organized into dedicated monthly archives. Click on any month below to view that month's complete date-wise problem index, direct solution code (**Java**, **Python**, **C++**, **JavaScript**), video walkthroughs, and editorial notes:
 
-### 📅 2026 Monthly Archives Directory
+### 🚀 2027 Monthly Archives Directory (New Series — Starting 01 Jan 2027)
+
+| Month | Season / Quarter | Status | Solved Problems | Direct Folder Link |
+| :--- | :---: | :---: | :---: | :--- |
+| ❄️ **January** | Winter (Q1) | 🚀 **Starts 01 Jan 2027** | **0 / 31** | [👉 **Open January 2027 Folder**](./solutions/2027/January/) |
+| 🌸 **February** | Late Winter (Q1) | ⏳ Upcoming | **0 / 28** | [👉 **Open February 2027 Folder**](./solutions/2027/February/) |
+| 🌷 **March** | Spring (Q1) | ⏳ Upcoming | **0 / 31** | [👉 **Open March 2027 Folder**](./solutions/2027/March/) |
+| 🌿 **April** | Spring (Q2) | ⏳ Upcoming | **0 / 30** | [👉 **Open April 2027 Folder**](./solutions/2027/April/) |
+| ☀️ **May** | Early Summer (Q2) | ⏳ Upcoming | **0 / 31** | [👉 **Open May 2027 Folder**](./solutions/2027/May/) |
+| 🌊 **June** | Summer (Q2) | ⏳ Upcoming | **0 / 30** | [👉 **Open June 2027 Folder**](./solutions/2027/June/) |
+| 🍉 **July** | Mid Summer (Q3) | ⏳ Upcoming | **0 / 31** | [👉 **Open July 2027 Folder**](./solutions/2027/July/) |
+| 🌴 **August** | Late Summer (Q3) | ⏳ Upcoming | **0 / 31** | [👉 **Open August 2027 Folder**](./solutions/2027/August/) |
+| 🍂 **September** | Autumn (Q3) | ⏳ Upcoming | **0 / 30** | [👉 **Open September 2027 Folder**](./solutions/2027/September/) |
+| 🎃 **October** | Autumn (Q4) | ⏳ Upcoming | **0 / 31** | [👉 **Open October 2027 Folder**](./solutions/2027/October/) |
+| 🍁 **November** | Late Autumn (Q4) | ⏳ Upcoming | **0 / 30** | [👉 **Open November 2027 Folder**](./solutions/2027/November/) |
+| 🎄 **December** | Winter Finale (Q4) | ⏳ Upcoming | **0 / 31** | [👉 **Open December 2027 Folder**](./solutions/2027/December/) |
+
+> [!TIP]
+> **Clicking any month above directly opens that month's dedicated 2027 folder** under [`solutions/2027/`](./solutions/2027/)!
+
+<details>
+<summary><strong>📅 2026 Monthly Archives Directory (Complete Series — 365 / 365 Days Solved) — Click to expand</strong></summary>
 
 | Month | Season / Quarter | Status | Solved Problems | Direct Folder Link |
 | :--- | :---: | :---: | :---: | :--- |
@@ -176,8 +201,7 @@ Daily LeetCode solutions are organized into dedicated monthly archives. Click on
 | 🍁 **November** | Late Autumn (Q4) | 🟢 **Complete Series** | **30 Solved** | [👉 **Open November Folder (30 Days Solved)**](./solutions/November/) |
 | 🎄 **December** | Winter Finale (Q4) | 🟢 **Complete Series** | **31 Solved** | [👉 **Open December Folder (31 Days Solved)**](./solutions/December/) |
 
-> [!TIP]
-> **Clicking any month above directly opens that month's dedicated folder**, displaying its interactive date-wise problem table, direct Java, Python, C++, and JavaScript code links, video walkthroughs, and comprehensive READMEs!
+</details>
 
 
 ---

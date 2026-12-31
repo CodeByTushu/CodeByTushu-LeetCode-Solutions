@@ -17,9 +17,29 @@
 
 ---
 
-## 📅 2026 Monthly Archives Directory
+## 🚀 2027 Monthly Archives Directory (New Series — Starting 01 Jan 2027)
 
-Select any month below to jump straight to that month's folder and view its date-wise solutions:
+Select any month below to jump straight to that month's 2027 folder:
+
+| Month | Quarter / Season | Solved Problems | Status | Direct Folder Link |
+| :--- | :---: | :---: | :---: | :--- |
+| ❄️ **January** | Q1 (Winter) | **0 / 31 Solved** | 🚀 **Starts 01 Jan 2027** | [👉 **Open January 2027**](./2027/January/) |
+| 🌸 **February** | Q1 (Late Winter) | **0 / 28 Solved** | ⏳ Upcoming | [👉 **Open February 2027**](./2027/February/) |
+| 🌷 **March** | Q1 (Spring) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open March 2027**](./2027/March/) |
+| 🌿 **April** | Q2 (Spring) | **0 / 30 Solved** | ⏳ Upcoming | [👉 **Open April 2027**](./2027/April/) |
+| ☀️ **May** | Q2 (Early Summer) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open May 2027**](./2027/May/) |
+| 🌊 **June** | Q2 (Summer) | **0 / 30 Solved** | ⏳ Upcoming | [👉 **Open June 2027**](./2027/June/) |
+| 🍉 **July** | Q3 (Mid Summer) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open July 2027**](./2027/July/) |
+| 🌴 **August** | Q3 (Late Summer) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open August 2027**](./2027/August/) |
+| 🍂 **September** | Q3 (Autumn) | **0 / 30 Solved** | ⏳ Upcoming | [👉 **Open September 2027**](./2027/September/) |
+| 🎃 **October** | Q4 (Autumn) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open October 2027**](./2027/October/) |
+| 🍁 **November** | Q4 (Late Autumn) | **0 / 30 Solved** | ⏳ Upcoming | [👉 **Open November 2027**](./2027/November/) |
+| 🎄 **December** | Q4 (Winter Finale) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open December 2027**](./2027/December/) |
+
+---
+
+<details>
+<summary><strong>📅 2026 Monthly Archives Directory (Complete Series — 365 / 365 Days Solved) — Click to expand</strong></summary>
 
 | Month | Quarter / Season | Solved Problems | Status | Direct Folder Link |
 | :--- | :---: | :---: | :---: | :--- |
@@ -35,6 +55,8 @@ Select any month below to jump straight to that month's folder and view its date
 | 🎃 **October** | **Q4 (Autumn)** | **31 Solved** | 🟢 **Complete Series** | [👉 **Browse October Solutions (31 Days)**](./October/) |
 | 🍁 **November** | **Q4 (Late Autumn)** | **30 Solved** | 🟢 **Complete Series** | [👉 **Browse November Solutions (30 Days)**](./November/) |
 | 🎄 **December** | **Q4 (Winter Finale)** | **31 Solved** | 🟢 **Complete Series** | [👉 **Browse December Solutions (31 Days)**](./December/) |
+
+</details>
 
 ---
 

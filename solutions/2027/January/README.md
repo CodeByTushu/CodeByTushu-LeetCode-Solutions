@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **0 / 31** | 🚀 Starts 01 Jan 2027 |
-| 🟢 **Easy Problems** | **0** | — |
+| **Total Solved Problems** | **1 / 31** | 🟢 Active Series (Day 01 completed 🚀) |
+| 🟢 **Easy Problems** | **1** | Problem #278 |
 | 🟡 **Medium Problems** | **0** | — |
 | 🔴 **Hard Problems** | **0** | — |
-| 💻 **Language Coverage** | **4 Languages** | Java, Python, C++, JavaScript |
-| 🎥 **Video Walkthroughs** | **0 / 0** | YouTube solution walkthroughs attached |
+| 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript |
+| 🎥 **Video Walkthroughs** | **1 / 1** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,19 +34,20 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
-| — | *Solutions for January 2027 will appear here daily* | — | — | — | — | — | — | — | — |
+| **278** | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | <span style="color:#00b8a3">**Easy**</span> | 01 Jan 2027 | [Java](./01-January/278-First-Bad-Version/Solution.java) | [Python](./01-January/278-First-Bad-Version/solution.py) | [C++](./01-January/278-First-Bad-Version/solution.cpp) | [JS](./01-January/278-First-Bad-Version/solution.js) | [Watch Video](https://youtu.be/V3NUsHmUiLg) | [📁 01-January](./01-January/278-First-Bad-Version/) |
 
 ---
 
 ## 📅 Date-Wise Directory Navigation
 
-- *Daily folders (`01-January` through `31-January`) will be added here as each problem is published.*
+- 📍 **[01 January 2027](./01-January/)**: [#278 First Bad Version](./01-January/278-First-Bad-Version/) — <span style="color:#00b8a3">Easy</span>
 
 ---
 
 ## 🏷️ Problem Categories & Tags in January 2027
 
-- *Tags will be populated as daily problems are added.*
+- **Binary Search**: [#278](./01-January/278-First-Bad-Version/)
+- **Interactive**: [#278](./01-January/278-First-Bad-Version/)
 
 ---
 

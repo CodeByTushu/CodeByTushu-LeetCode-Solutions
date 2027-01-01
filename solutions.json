@@ -1,5 +1,53 @@
 [
   {
+    "id": "278",
+    "title": "First Bad Version",
+    "slug": "first-bad-version",
+    "date": "01 January 2027",
+    "dateIso": "2027-01-01",
+    "formattedDate": "01 Jan 2027",
+    "year": "2027",
+    "month": "January",
+    "dayFolder": "01-January",
+    "problemFolder": "278-First-Bad-Version",
+    "folderPath": "solutions/2027/January/01-January/278-First-Bad-Version",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/first-bad-version/",
+    "leetcodeUrl": "https://leetcode.com/problems/first-bad-version/",
+    "youtubeUrl": "https://youtu.be/V3NUsHmUiLg",
+    "tags": [
+      "Binary Search",
+      "Interactive"
+    ],
+    "summary": "Find the first bad version in [1, n] minimizing API calls using overflow-safe binary search in O(log n) time and O(1) space.",
+    "approach": "Binary search over [1, n] with mid = left + (right - left) / 2. If isBadVersion(mid) is true, move right = mid; otherwise move left = mid + 1. Return left when the range converges.",
+    "timeComplexity": "O(log n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/2027/January/01-January/278-First-Bad-Version/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/2027/January/01-January/278-First-Bad-Version/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/2027/January/01-January/278-First-Bad-Version/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/2027/January/01-January/278-First-Bad-Version/solution.js"
+      }
+    }
+  },
+  {
     "id": "1791",
     "title": "Find Center of Star Graph",
     "slug": "find-center-of-star-graph",

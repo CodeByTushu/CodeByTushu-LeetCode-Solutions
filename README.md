@@ -14,7 +14,11 @@
   <a href="https://codebytushu.com"><img src="https://img.shields.io/badge/Official%20Site-CodeByTushu.com-0ea5e9?style=for-the-badge&logo=safari&logoColor=white" alt="Official Website"/></a>
   <a href="https://www.youtube.com/@codebytushu"><img src="https://img.shields.io/badge/YouTube-@codebytushu-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube Channel"/></a>
   <a href="#-supported-programming-languages--implementation-philosophy"><img src="https://img.shields.io/badge/Languages-Java%20%7C%20Python%20%7C%20C%2B%2B%20%7C%20JavaScript-10b981?style=for-the-badge&logo=codeforces&logoColor=white" alt="Languages"/></a>
+  <a href="https://youtu.be/YRcHwIwS4Lk"><img src="https://img.shields.io/badge/📱_Official_App-Watch_Launch_Video-ff0000?style=for-the-badge&logo=youtube&logoColor=white" alt="CodeByTushu App Launch Video"/></a>
 </p>
+
+> [!TIP]
+> **📱 CodeByTushu Official App is Now Live!** For complete data, features, and full access to daily LeetCode solutions, **[watch the official launch video on YouTube](https://youtu.be/YRcHwIwS4Lk)** (app download link in the video description) or visit **[codebytushu.com/Leetcode](https://codebytushu.com/Leetcode/)**.
 
 ---
 

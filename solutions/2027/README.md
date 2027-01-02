@@ -21,7 +21,7 @@
 
 | Month | Quarter / Season | Solved Problems | Status | Direct Folder Link |
 | :--- | :---: | :---: | :---: | :--- |
-| ❄️ **January** | Q1 (Winter) | **1 / 31 Solved** | 🟢 **Active Series** | [👉 **Open January 2027**](./January/) |
+| ❄️ **January** | Q1 (Winter) | **2 / 31 Solved** | 🟢 **Active Series** | [👉 **Open January 2027**](./January/) |
 | 🌸 **February** | Q1 (Late Winter) | **0 / 28 Solved** | ⏳ Upcoming | [👉 **Open February 2027**](./February/) |
 | 🌷 **March** | Q1 (Spring) | **0 / 31 Solved** | ⏳ Upcoming | [👉 **Open March 2027**](./March/) |
 | 🌿 **April** | Q2 (Spring) | **0 / 30 Solved** | ⏳ Upcoming | [👉 **Open April 2027**](./April/) |

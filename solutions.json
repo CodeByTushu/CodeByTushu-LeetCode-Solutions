@@ -1,5 +1,53 @@
 [
   {
+    "id": "1796",
+    "title": "Second Largest Digit in a String",
+    "slug": "second-largest-digit-in-a-string",
+    "date": "02 January 2027",
+    "dateIso": "2027-01-02",
+    "formattedDate": "02 Jan 2027",
+    "year": "2027",
+    "month": "January",
+    "dayFolder": "02-January",
+    "problemFolder": "1796-Second-Largest-Digit-in-a-String",
+    "folderPath": "solutions/2027/January/02-January/1796-Second-Largest-Digit-in-a-String",
+    "difficulty": "Easy",
+    "problemUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "leetcodeUrl": "https://leetcode.com/problems/second-largest-digit-in-a-string/",
+    "youtubeUrl": "https://youtu.be/Ckki4hwVwhc",
+    "tags": [
+      "Hash Table",
+      "String"
+    ],
+    "summary": "Find the second largest distinct numerical digit in an alphanumeric string in a single pass using two tracking variables (first and second) in O(n) time.",
+    "approach": "Initialize first = -1 and second = -1. For every digit character converted to d, if d > first shift second = first and set first = d; else if d < first && d > second update second = d. Return second.",
+    "timeComplexity": "O(n)",
+    "auxiliarySpaceComplexity": "O(1)",
+    "spaceComplexity": "O(1)",
+    "languages": {
+      "java": {
+        "name": "Java",
+        "file": "Solution.java",
+        "relativePath": "solutions/2027/January/02-January/1796-Second-Largest-Digit-in-a-String/Solution.java"
+      },
+      "python": {
+        "name": "Python",
+        "file": "solution.py",
+        "relativePath": "solutions/2027/January/02-January/1796-Second-Largest-Digit-in-a-String/solution.py"
+      },
+      "cpp": {
+        "name": "C++",
+        "file": "solution.cpp",
+        "relativePath": "solutions/2027/January/02-January/1796-Second-Largest-Digit-in-a-String/solution.cpp"
+      },
+      "javascript": {
+        "name": "JavaScript",
+        "file": "solution.js",
+        "relativePath": "solutions/2027/January/02-January/1796-Second-Largest-Digit-in-a-String/solution.js"
+      }
+    }
+  },
+  {
     "id": "278",
     "title": "First Bad Version",
     "slug": "first-bad-version",

@@ -21,12 +21,12 @@
 
 | Metric | Count | Details |
 | :--- | :---: | :--- |
-| **Total Solved Problems** | **1 / 31** | 🟢 Active Series (Day 01 completed 🚀) |
-| 🟢 **Easy Problems** | **1** | Problem #278 |
+| **Total Solved Problems** | **2 / 31** | 🟢 Active Series (Days 01 – 02 completed 🚀) |
+| 🟢 **Easy Problems** | **2** | Problems #278, #1796 |
 | 🟡 **Medium Problems** | **0** | — |
 | 🔴 **Hard Problems** | **0** | — |
 | 💻 **Language Coverage** | **100%** | Java, Python, C++, JavaScript |
-| 🎥 **Video Walkthroughs** | **1 / 1** | YouTube solution walkthroughs attached |
+| 🎥 **Video Walkthroughs** | **2 / 2** | YouTube solution walkthroughs attached |
 
 ---
 
@@ -34,12 +34,14 @@
 
 | # | Problem Title | Difficulty | Date | Java | Python | C++ | JS | Video | Problem Folder |
 |:---:|:---|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
+| **1796** | [Second Largest Digit in a String](https://leetcode.com/problems/second-largest-digit-in-a-string/) | <span style="color:#00b8a3">**Easy**</span> | 02 Jan 2027 | [Java](./02-January/1796-Second-Largest-Digit-in-a-String/Solution.java) | [Python](./02-January/1796-Second-Largest-Digit-in-a-String/solution.py) | [C++](./02-January/1796-Second-Largest-Digit-in-a-String/solution.cpp) | [JS](./02-January/1796-Second-Largest-Digit-in-a-String/solution.js) | [Watch Video](https://youtu.be/Ckki4hwVwhc) | [📁 02-January](./02-January/1796-Second-Largest-Digit-in-a-String/) |
 | **278** | [First Bad Version](https://leetcode.com/problems/first-bad-version/) | <span style="color:#00b8a3">**Easy**</span> | 01 Jan 2027 | [Java](./01-January/278-First-Bad-Version/Solution.java) | [Python](./01-January/278-First-Bad-Version/solution.py) | [C++](./01-January/278-First-Bad-Version/solution.cpp) | [JS](./01-January/278-First-Bad-Version/solution.js) | [Watch Video](https://youtu.be/V3NUsHmUiLg) | [📁 01-January](./01-January/278-First-Bad-Version/) |
 
 ---
 
 ## 📅 Date-Wise Directory Navigation
 
+- 📍 **[02 January 2027](./02-January/)**: [#1796 Second Largest Digit in a String](./02-January/1796-Second-Largest-Digit-in-a-String/) — <span style="color:#00b8a3">Easy</span>
 - 📍 **[01 January 2027](./01-January/)**: [#278 First Bad Version](./01-January/278-First-Bad-Version/) — <span style="color:#00b8a3">Easy</span>
 
 ---
@@ -47,7 +49,9 @@
 ## 🏷️ Problem Categories & Tags in January 2027
 
 - **Binary Search**: [#278](./01-January/278-First-Bad-Version/)
+- **Hash Table**: [#1796](./02-January/1796-Second-Largest-Digit-in-a-String/)
 - **Interactive**: [#278](./01-January/278-First-Bad-Version/)
+- **String**: [#1796](./02-January/1796-Second-Largest-Digit-in-a-String/)
 
 ---
 
